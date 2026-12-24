@@ -1,0 +1,3502 @@
+[
+ {
+  "chapter": 1,
+  "front": "Three parts of the personal scope test for a procedure?",
+  "back": "Can you perform the steps, recognize early failure, and manage or transfer the complication",
+  "domain": "foundations",
+  "id": 1
+ },
+ {
+  "chapter": 1,
+  "front": "Question to answer before any procedure?",
+  "back": "What will this find or fix, and will the result change care",
+  "domain": "foundations",
+  "id": 2
+ },
+ {
+  "chapter": 1,
+  "front": "Absolute contraindication to joint corticosteroid injection?",
+  "back": "Suspected infection of the joint",
+  "domain": "foundations",
+  "id": 3
+ },
+ {
+  "chapter": 1,
+  "front": "What does consent discussion include?",
+  "back": "Nature, benefit, material risks, alternatives including none, operator, and aftercare",
+  "domain": "foundations",
+  "id": 4
+ },
+ {
+  "chapter": 1,
+  "front": "Four elements of decision capacity?",
+  "back": "Understand, appreciate, reason, and express a choice",
+  "domain": "foundations",
+  "id": 5
+ },
+ {
+  "chapter": 1,
+  "front": "Who should interpret consent for a patient with limited English?",
+  "back": "A qualified medical interpreter, not a family member or child",
+  "domain": "foundations",
+  "id": 6
+ },
+ {
+  "chapter": 1,
+  "front": "What is teach-back?",
+  "back": "Patient restates the plan in their own words to confirm understanding",
+  "domain": "foundations",
+  "id": 7
+ },
+ {
+  "chapter": 1,
+  "front": "Can a patient withdraw consent mid-procedure?",
+  "back": "Yes; stop safely, explain implications, and document",
+  "domain": "foundations",
+  "id": 8
+ },
+ {
+  "chapter": 1,
+  "front": "Three elements of the Universal Protocol?",
+  "back": "Pre-procedure verification, site marking, and time-out",
+  "domain": "foundations",
+  "id": 9
+ },
+ {
+  "chapter": 1,
+  "front": "Adult IM epinephrine dose for anaphylaxis?",
+  "back": "0.3 to 0.5 mg in the anterolateral thigh, repeat every 5 to 15 minutes",
+  "domain": "foundations",
+  "id": 10
+ },
+ {
+  "chapter": 1,
+  "front": "When to mark a skin lesion?",
+  "back": "Before anesthetic, with patient confirmation and ideally a photograph",
+  "domain": "foundations",
+  "id": 11
+ },
+ {
+  "chapter": 1,
+  "front": "Most common acute event in office procedure rooms?",
+  "back": "Vasovagal syncope",
+  "domain": "foundations",
+  "id": 12
+ },
+ {
+  "chapter": 1,
+  "front": "Key safeguard for pathology results?",
+  "back": "A tracked specimen log reviewed regularly with named follow-up",
+  "domain": "foundations",
+  "id": 13
+ },
+ {
+  "chapter": 1,
+  "front": "What does CPT modifier 25 signify?",
+  "back": "Significant, separately identifiable evaluation and management on the same day as a minor procedure",
+  "domain": "foundations",
+  "id": 14
+ },
+ {
+  "chapter": 1,
+  "front": "CLIA level needed for most office point-of-care tests?",
+  "back": "Certificate of waiver",
+  "domain": "foundations",
+  "id": 15
+ },
+ {
+  "chapter": 1,
+  "front": "How often must the OSHA bloodborne pathogen exposure plan be reviewed?",
+  "back": "At least yearly",
+  "domain": "foundations",
+  "id": 16
+ },
+ {
+  "chapter": 2,
+  "front": "When use soap and water instead of alcohol rub?",
+  "back": "Visible soil, after toilet, and C. difficile or norovirus care",
+  "domain": "foundations",
+  "id": 17
+ },
+ {
+  "chapter": 2,
+  "front": "Alcohol concentration in preferred hand rub?",
+  "back": "60 to 95 percent",
+  "domain": "foundations",
+  "id": 18
+ },
+ {
+  "chapter": 2,
+  "front": "Antiseptic that can injure cornea and middle ear?",
+  "back": "Chlorhexidine",
+  "domain": "foundations",
+  "id": 19
+ },
+ {
+  "chapter": 2,
+  "front": "Time alcohol prep needs to dry on hairless skin before cautery?",
+  "back": "About 3 minutes, longer in hair; remove pooled liquid",
+  "domain": "foundations",
+  "id": 20
+ },
+ {
+  "chapter": 2,
+  "front": "Preferred hair removal before a procedure?",
+  "back": "Clip if necessary; do not shave",
+  "domain": "foundations",
+  "id": 21
+ },
+ {
+  "chapter": 2,
+  "front": "HIV risk after percutaneous exposure?",
+  "back": "About 0.3 percent",
+  "domain": "foundations",
+  "id": 22
+ },
+ {
+  "chapter": 2,
+  "front": "HCV risk after needlestick?",
+  "back": "About 0.2 percent",
+  "domain": "foundations",
+  "id": 23
+ },
+ {
+  "chapter": 2,
+  "front": "Latest time to start HIV PEP?",
+  "back": "Generally within 72 hours, ideally within hours",
+  "domain": "foundations",
+  "id": 24
+ },
+ {
+  "chapter": 2,
+  "front": "Duration of HIV PEP?",
+  "back": "28 days, three drugs",
+  "domain": "foundations",
+  "id": 25
+ },
+ {
+  "chapter": 2,
+  "front": "Protective hepatitis B surface antibody level?",
+  "back": "10 mIU/mL or higher",
+  "domain": "foundations",
+  "id": 26
+ },
+ {
+  "chapter": 2,
+  "front": "Nonimmune worker exposed to HBsAg positive blood gets?",
+  "back": "Hepatitis B immune globulin and vaccine",
+  "domain": "foundations",
+  "id": 27
+ },
+ {
+  "chapter": 2,
+  "front": "Spaulding class of a vaginal speculum?",
+  "back": "Semicritical; high-level disinfection at minimum",
+  "domain": "foundations",
+  "id": 28
+ },
+ {
+  "chapter": 2,
+  "front": "How often run biological sterilizer indicators?",
+  "back": "At least weekly and with every implant load",
+  "domain": "foundations",
+  "id": 29
+ },
+ {
+  "chapter": 2,
+  "front": "Usual discard time for an opened multidose vial?",
+  "back": "28 days unless manufacturer states otherwise",
+  "domain": "foundations",
+  "id": 30
+ },
+ {
+  "chapter": 2,
+  "front": "Transport for tissue culture?",
+  "back": "Sterile saline or moist gauze in a sterile container, never formalin",
+  "domain": "foundations",
+  "id": 31
+ },
+ {
+  "chapter": 2,
+  "front": "Minimum formalin to tissue volume ratio?",
+  "back": "About 10 to 1",
+  "domain": "foundations",
+  "id": 32
+ },
+ {
+  "chapter": 3,
+  "front": "Maximum lidocaine dose without epinephrine?",
+  "back": "4.5 mg/kg, up to 300 mg",
+  "domain": "foundations",
+  "id": 33
+ },
+ {
+  "chapter": 3,
+  "front": "Maximum lidocaine dose with epinephrine?",
+  "back": "7 mg/kg, up to 500 mg",
+  "domain": "foundations",
+  "id": 34
+ },
+ {
+  "chapter": 3,
+  "front": "Approximate maximum plain bupivacaine dose?",
+  "back": "2.5 mg/kg, up to 175 mg",
+  "domain": "foundations",
+  "id": 35
+ },
+ {
+  "chapter": 3,
+  "front": "Milligrams per mL in 1 percent solution?",
+  "back": "10 mg/mL",
+  "domain": "foundations",
+  "id": 36
+ },
+ {
+  "chapter": 3,
+  "front": "Buffering ratio for lidocaine?",
+  "back": "9 mL 1 percent lidocaine to 1 mL 8.4 percent sodium bicarbonate",
+  "domain": "foundations",
+  "id": 37
+ },
+ {
+  "chapter": 3,
+  "front": "Components of LET?",
+  "back": "Lidocaine 4 percent, epinephrine 0.1 percent, tetracaine 0.5 percent",
+  "domain": "foundations",
+  "id": 38
+ },
+ {
+  "chapter": 3,
+  "front": "How long to apply LET?",
+  "back": "20 to 30 minutes on an open wound",
+  "domain": "foundations",
+  "id": 39
+ },
+ {
+  "chapter": 3,
+  "front": "How long for EMLA on intact skin?",
+  "back": "About 60 minutes under occlusion",
+  "domain": "foundations",
+  "id": 40
+ },
+ {
+  "chapter": 3,
+  "front": "Serious toxicity of prilocaine and benzocaine?",
+  "back": "Methemoglobinemia",
+  "domain": "foundations",
+  "id": 41
+ },
+ {
+  "chapter": 3,
+  "front": "Treatment of significant methemoglobinemia?",
+  "back": "Methylene blue, avoided in G6PD deficiency",
+  "domain": "foundations",
+  "id": 42
+ },
+ {
+  "chapter": 3,
+  "front": "Early signs of local anesthetic systemic toxicity?",
+  "back": "Metallic taste, perioral tingling, tinnitus, agitation",
+  "domain": "foundations",
+  "id": 43
+ },
+ {
+  "chapter": 3,
+  "front": "Specific therapy for serious local anesthetic toxicity?",
+  "back": "20 percent lipid emulsion with airway support",
+  "domain": "foundations",
+  "id": 44
+ },
+ {
+  "chapter": 3,
+  "front": "Lipid bolus for adult over 70 kg?",
+  "back": "About 100 mL over 2 to 3 minutes, then infusion",
+  "domain": "foundations",
+  "id": 45
+ },
+ {
+  "chapter": 3,
+  "front": "Drugs avoided in local anesthetic cardiac arrest?",
+  "back": "Vasopressin, calcium channel blockers, beta blockers, lidocaine",
+  "domain": "foundations",
+  "id": 46
+ },
+ {
+  "chapter": 3,
+  "front": "Family of anesthetic linked to PABA allergy?",
+  "back": "Esters such as procaine, tetracaine and benzocaine",
+  "domain": "foundations",
+  "id": 47
+ },
+ {
+  "chapter": 3,
+  "front": "Why field block an abscess?",
+  "back": "Acidic infected tissue reduces anesthetic penetration",
+  "domain": "foundations",
+  "id": 48
+ },
+ {
+  "chapter": 4,
+  "front": "Phases of wound healing?",
+  "back": "Hemostasis, inflammation, proliferation, remodeling",
+  "domain": "foundations",
+  "id": 49
+ },
+ {
+  "chapter": 4,
+  "front": "Wound strength at 3 weeks?",
+  "back": "About 20 percent of normal skin",
+  "domain": "foundations",
+  "id": 50
+ },
+ {
+  "chapter": 4,
+  "front": "Maximum eventual scar strength?",
+  "back": "About 80 percent of normal skin",
+  "domain": "foundations",
+  "id": 51
+ },
+ {
+  "chapter": 4,
+  "front": "Best skin needle type?",
+  "back": "Reverse cutting, three-eighths circle",
+  "domain": "foundations",
+  "id": 52
+ },
+ {
+  "chapter": 4,
+  "front": "Suture size typical for the face?",
+  "back": "6-0 monofilament",
+  "domain": "foundations",
+  "id": 53
+ },
+ {
+  "chapter": 4,
+  "front": "Facial suture removal time?",
+  "back": "3 to 5 days",
+  "domain": "foundations",
+  "id": 54
+ },
+ {
+  "chapter": 4,
+  "front": "Removal time for back and lower limb sutures?",
+  "back": "10 to 14 days",
+  "domain": "foundations",
+  "id": 55
+ },
+ {
+  "chapter": 4,
+  "front": "Braided absorbable suture keeping about half strength at 3 weeks?",
+  "back": "Polyglactin 910",
+  "domain": "foundations",
+  "id": 56
+ },
+ {
+  "chapter": 4,
+  "front": "Absorbable monofilament keeping strength about 6 weeks?",
+  "back": "Polydioxanone",
+  "domain": "foundations",
+  "id": 57
+ },
+ {
+  "chapter": 4,
+  "front": "Blade used for most small excisions?",
+  "back": "Number 15",
+  "domain": "foundations",
+  "id": 58
+ },
+ {
+  "chapter": 4,
+  "front": "Fusiform excision proportion?",
+  "back": "Length about 3 times width, end angles about 30 degrees",
+  "domain": "foundations",
+  "id": 59
+ },
+ {
+  "chapter": 4,
+  "front": "Stitch for a triangular flap tip?",
+  "back": "Half-buried horizontal mattress corner stitch",
+  "domain": "foundations",
+  "id": 60
+ },
+ {
+  "chapter": 4,
+  "front": "Tetanus booster interval for clean minor wound?",
+  "back": "10 years or more since last dose",
+  "domain": "foundations",
+  "id": 61
+ },
+ {
+  "chapter": 4,
+  "front": "Tetanus booster interval for other wounds?",
+  "back": "5 years or more since last dose",
+  "domain": "foundations",
+  "id": 62
+ },
+ {
+  "chapter": 4,
+  "front": "Difference between hypertrophic scar and keloid?",
+  "back": "Keloid grows beyond wound margins",
+  "domain": "foundations",
+  "id": 63
+ },
+ {
+  "chapter": 4,
+  "front": "Management of purulent sutured wound?",
+  "back": "Remove sutures to drain, culture, treat",
+  "domain": "foundations",
+  "id": 64
+ },
+ {
+  "chapter": 5,
+  "front": "PAUSE interval for factor Xa inhibitor before low-risk procedure?",
+  "back": "Hold 1 day; 2 days for high bleeding risk",
+  "domain": "foundations",
+  "id": 65
+ },
+ {
+  "chapter": 5,
+  "front": "Dabigatran hold with CrCl 30 to 49 for high-risk procedure?",
+  "back": "About 4 days",
+  "domain": "foundations",
+  "id": 66
+ },
+ {
+  "chapter": 5,
+  "front": "Is heparin bridging used with DOACs?",
+  "back": "No",
+  "domain": "foundations",
+  "id": 67
+ },
+ {
+  "chapter": 5,
+  "front": "Which warfarin patients may need bridging?",
+  "back": "Mechanical mitral valve, recent stroke, or recent VTE",
+  "domain": "foundations",
+  "id": 68
+ },
+ {
+  "chapter": 5,
+  "front": "Elective noncardiac surgery after ACS stent ideally waits?",
+  "back": "About 12 months of dual antiplatelet therapy",
+  "domain": "foundations",
+  "id": 69
+ },
+ {
+  "chapter": 5,
+  "front": "Days to hold clopidogrel when unavoidable?",
+  "back": "About 5 days",
+  "domain": "foundations",
+  "id": 70
+ },
+ {
+  "chapter": 5,
+  "front": "Days to hold prasugrel when unavoidable?",
+  "back": "About 7 days",
+  "domain": "foundations",
+  "id": 71
+ },
+ {
+  "chapter": 5,
+  "front": "Platelet count generally adequate for minor superficial procedures?",
+  "back": "Above about 50,000 per microliter",
+  "domain": "foundations",
+  "id": 72
+ },
+ {
+  "chapter": 5,
+  "front": "Most common inherited bleeding disorder?",
+  "back": "von Willebrand disease",
+  "domain": "foundations",
+  "id": 73
+ },
+ {
+  "chapter": 5,
+  "front": "Does INR predict bleeding reliably in cirrhosis?",
+  "back": "No",
+  "domain": "foundations",
+  "id": 74
+ },
+ {
+  "chapter": 5,
+  "front": "Normal ankle-brachial index range?",
+  "back": "1.0 to 1.4; 0.90 or lower indicates disease",
+  "domain": "foundations",
+  "id": 75
+ },
+ {
+  "chapter": 5,
+  "front": "Dental endocarditis prophylaxis, no allergy?",
+  "back": "Amoxicillin 2 g orally 30 to 60 minutes before",
+  "domain": "foundations",
+  "id": 76
+ },
+ {
+  "chapter": 5,
+  "front": "Antibiotic no longer advised for dental prophylaxis?",
+  "back": "Clindamycin",
+  "domain": "foundations",
+  "id": 77
+ },
+ {
+  "chapter": 5,
+  "front": "Preferred cautery near a pacemaker?",
+  "back": "Heat cautery or bipolar forceps",
+  "domain": "foundations",
+  "id": 78
+ },
+ {
+  "chapter": 5,
+  "front": "Initial home measure for post-procedure bleeding?",
+  "back": "Firm continuous pressure for 20 minutes",
+  "domain": "foundations",
+  "id": 79
+ },
+ {
+  "chapter": 5,
+  "front": "Reversal agent for dabigatran?",
+  "back": "Idarucizumab",
+  "domain": "foundations",
+  "id": 80
+ },
+ {
+  "chapter": 6,
+  "front": "Best probe for superficial soft tissue?",
+  "back": "High frequency linear probe",
+  "domain": "foundations",
+  "id": 81
+ },
+ {
+  "chapter": 6,
+  "front": "Effect of raising ultrasound frequency?",
+  "back": "Better resolution, less penetration",
+  "domain": "foundations",
+  "id": 82
+ },
+ {
+  "chapter": 6,
+  "front": "Appearance of simple fluid?",
+  "back": "Anechoic, black",
+  "domain": "foundations",
+  "id": 83
+ },
+ {
+  "chapter": 6,
+  "front": "Tendon darkness that resolves on tilting?",
+  "back": "Anisotropy",
+  "domain": "foundations",
+  "id": 84
+ },
+ {
+  "chapter": 6,
+  "front": "Bright band deep to a cyst?",
+  "back": "Posterior acoustic enhancement",
+  "domain": "foundations",
+  "id": 85
+ },
+ {
+  "chapter": 6,
+  "front": "Dark band deep to a stone or bone?",
+  "back": "Acoustic shadowing",
+  "domain": "foundations",
+  "id": 86
+ },
+ {
+  "chapter": 6,
+  "front": "In-plane needle approach advantage?",
+  "back": "Whole shaft and tip visible",
+  "domain": "foundations",
+  "id": 87
+ },
+ {
+  "chapter": 6,
+  "front": "Action when needle tip disappears?",
+  "back": "Stop advancing and realign the probe",
+  "domain": "foundations",
+  "id": 88
+ },
+ {
+  "chapter": 6,
+  "front": "Ultrasound finding of cellulitis?",
+  "back": "Cobblestone subcutaneous edema",
+  "domain": "foundations",
+  "id": 89
+ },
+ {
+  "chapter": 6,
+  "front": "Squish sign indicates?",
+  "back": "Swirling debris within an abscess on compression",
+  "domain": "foundations",
+  "id": 90
+ },
+ {
+  "chapter": 6,
+  "front": "Bladder volume formula?",
+  "back": "Length x width x height x about 0.52",
+  "domain": "foundations",
+  "id": 91
+ },
+ {
+  "chapter": 6,
+  "front": "Aortic diameter defining aneurysm?",
+  "back": "3.0 cm or larger",
+  "domain": "foundations",
+  "id": 92
+ },
+ {
+  "chapter": 6,
+  "front": "USPSTF aneurysm screening group?",
+  "back": "Men 65 to 75 who ever smoked, one time",
+  "domain": "foundations",
+  "id": 93
+ },
+ {
+  "chapter": 6,
+  "front": "Disinfection for mucosal probe?",
+  "back": "High-level, even when covered",
+  "domain": "foundations",
+  "id": 94
+ },
+ {
+  "chapter": 6,
+  "front": "Lung sign of interstitial fluid?",
+  "back": "B-lines",
+  "domain": "foundations",
+  "id": 95
+ },
+ {
+  "chapter": 6,
+  "front": "Lymph node feature on ultrasound?",
+  "back": "Echogenic fatty hilum with vascular flow",
+  "domain": "foundations",
+  "id": 96
+ },
+ {
+  "chapter": 7,
+  "front": "Usual magnification of a handheld dermoscope?",
+  "back": "10 times",
+  "domain": "skin",
+  "id": 97
+ },
+ {
+  "chapter": 7,
+  "front": "Three-point dermoscopy checklist items?",
+  "back": "Asymmetry, atypical pigment network, blue-white structures; 2 or more warrants biopsy",
+  "domain": "skin",
+  "id": 98
+ },
+ {
+  "chapter": 7,
+  "front": "Dermoscopy hallmarks of basal cell carcinoma?",
+  "back": "Arborizing vessels, blue-gray ovoid nests, leaf-like and spoke-wheel areas, no pigment network",
+  "domain": "skin",
+  "id": 99
+ },
+ {
+  "chapter": 7,
+  "front": "Dermoscopy signs of seborrheic keratosis?",
+  "back": "Milia-like cysts, comedo-like openings, ridged surface",
+  "domain": "skin",
+  "id": 100
+ },
+ {
+  "chapter": 7,
+  "front": "Acral pigment pattern worrisome for melanoma?",
+  "back": "Parallel ridge pattern",
+  "domain": "skin",
+  "id": 101
+ },
+ {
+  "chapter": 7,
+  "front": "Preferred biopsy of suspected melanoma?",
+  "back": "Complete removal with 1 to 3 millimeter margins to adequate depth",
+  "domain": "skin",
+  "id": 102
+ },
+ {
+  "chapter": 7,
+  "front": "Common punch size for inflammatory dermatoses?",
+  "back": "4 millimeters",
+  "domain": "skin",
+  "id": 103
+ },
+ {
+  "chapter": 7,
+  "front": "Where to biopsy for direct immunofluorescence in blistering disease?",
+  "back": "Perilesional skin, in Michel transport medium",
+  "domain": "skin",
+  "id": 104
+ },
+ {
+  "chapter": 7,
+  "front": "Ideal lesion age for vasculitis biopsy?",
+  "back": "Less than 48 hours",
+  "domain": "skin",
+  "id": 105
+ },
+ {
+  "chapter": 7,
+  "front": "Routine skin specimen fixative?",
+  "back": "10 percent neutral buffered formalin",
+  "domain": "skin",
+  "id": 106
+ },
+ {
+  "chapter": 7,
+  "front": "Maximum lidocaine plain and with epinephrine?",
+  "back": "4.5 mg/kg (300 mg) plain; 7 mg/kg (500 mg) with epinephrine",
+  "domain": "skin",
+  "id": 107
+ },
+ {
+  "chapter": 7,
+  "front": "Lidocaine content of 1 percent solution?",
+  "back": "10 mg per milliliter",
+  "domain": "skin",
+  "id": 108
+ },
+ {
+  "chapter": 7,
+  "front": "Should apixaban be stopped for a punch biopsy?",
+  "back": "Usually no; control bleeding with pressure and suture",
+  "domain": "skin",
+  "id": 109
+ },
+ {
+  "chapter": 7,
+  "front": "How to orient a punch biopsy wound?",
+  "back": "Stretch skin perpendicular to relaxed tension lines, then punch",
+  "domain": "skin",
+  "id": 110
+ },
+ {
+  "chapter": 7,
+  "front": "Stepwise ABCDE melanoma criteria?",
+  "back": "Asymmetry, border, color, diameter over 6 mm, evolution",
+  "domain": "skin",
+  "id": 111
+ },
+ {
+  "chapter": 7,
+  "front": "Dermoscopy pattern of dermatofibroma?",
+  "back": "Central white patch with fine peripheral network",
+  "domain": "skin",
+  "id": 112
+ },
+ {
+  "chapter": 8,
+  "front": "Clinical clue to an epidermoid cyst?",
+  "back": "Central punctum on a firm mobile dermal nodule",
+  "domain": "skin",
+  "id": 113
+ },
+ {
+  "chapter": 8,
+  "front": "Typical site of pilar cysts?",
+  "back": "Scalp",
+  "domain": "skin",
+  "id": 114
+ },
+ {
+  "chapter": 8,
+  "front": "Soft tissue mass features needing imaging and referral?",
+  "back": "Over 5 cm, deep to fascia, fixed, firm, rapidly growing, recurrent",
+  "domain": "skin",
+  "id": 115
+ },
+ {
+  "chapter": 8,
+  "front": "Best first imaging for a superficial soft tissue mass?",
+  "back": "Ultrasound, then MRI if large or deep",
+  "domain": "skin",
+  "id": 116
+ },
+ {
+  "chapter": 8,
+  "front": "Best timing to excise an inflamed cyst?",
+  "back": "After inflammation settles, about 4 to 6 weeks",
+  "domain": "skin",
+  "id": 117
+ },
+ {
+  "chapter": 8,
+  "front": "Main cause of cyst recurrence?",
+  "back": "Retained cyst wall",
+  "domain": "skin",
+  "id": 118
+ },
+ {
+  "chapter": 8,
+  "front": "Fusiform excision length to width ratio and tip angle?",
+  "back": "About 3 to 1; about 30 degrees",
+  "domain": "skin",
+  "id": 119
+ },
+ {
+  "chapter": 8,
+  "front": "Nerve at risk in the posterior neck triangle?",
+  "back": "Spinal accessory nerve",
+  "domain": "skin",
+  "id": 120
+ },
+ {
+  "chapter": 8,
+  "front": "Effect of temporal branch facial nerve injury?",
+  "back": "Brow ptosis",
+  "domain": "skin",
+  "id": 121
+ },
+ {
+  "chapter": 8,
+  "front": "Customary clinical margin for low-risk basal cell carcinoma?",
+  "back": "About 4 millimeters",
+  "domain": "skin",
+  "id": 122
+ },
+ {
+  "chapter": 8,
+  "front": "Melanoma margin for Breslow up to 1 mm?",
+  "back": "1 centimeter",
+  "domain": "skin",
+  "id": 123
+ },
+ {
+  "chapter": 8,
+  "front": "Melanoma margin for Breslow over 2 mm?",
+  "back": "2 centimeters",
+  "domain": "skin",
+  "id": 124
+ },
+ {
+  "chapter": 8,
+  "front": "Sign of sudden many seborrheic keratoses with malignancy?",
+  "back": "Leser-Trelat sign",
+  "domain": "skin",
+  "id": 125
+ },
+ {
+  "chapter": 8,
+  "front": "Lesion that mimics pyogenic granuloma?",
+  "back": "Amelanotic melanoma",
+  "domain": "skin",
+  "id": 126
+ },
+ {
+  "chapter": 8,
+  "front": "Rapidly growing multinodular dermatofibroma suggests?",
+  "back": "Dermatofibrosarcoma protuberans",
+  "domain": "skin",
+  "id": 127
+ },
+ {
+  "chapter": 8,
+  "front": "Management of wound infection after excision?",
+  "back": "Open sutures to drain, culture, antibiotic for skin flora",
+  "domain": "skin",
+  "id": 128
+ },
+ {
+  "chapter": 9,
+  "front": "Boiling point of liquid nitrogen?",
+  "back": "About minus 196 degrees Celsius",
+  "domain": "skin",
+  "id": 129
+ },
+ {
+  "chapter": 9,
+  "front": "Why does cryotherapy cause hypopigmentation?",
+  "back": "Melanocytes are injured near minus 5 degrees Celsius",
+  "domain": "skin",
+  "id": 130
+ },
+ {
+  "chapter": 9,
+  "front": "Cold contraindications for cryotherapy?",
+  "back": "Cryoglobulinemia, cold agglutinin disease, cold urticaria",
+  "domain": "skin",
+  "id": 131
+ },
+ {
+  "chapter": 9,
+  "front": "Typical freeze for thin actinic keratosis?",
+  "back": "About 5 to 10 seconds with a 1 to 2 mm rim",
+  "domain": "skin",
+  "id": 132
+ },
+ {
+  "chapter": 9,
+  "front": "Typical freeze for common warts?",
+  "back": "10 to 30 seconds, repeated every 2 to 3 weeks",
+  "domain": "skin",
+  "id": 133
+ },
+ {
+  "chapter": 9,
+  "front": "Field therapy options for actinic keratoses?",
+  "back": "Fluorouracil, imiquimod, photodynamic therapy",
+  "domain": "skin",
+  "id": 134
+ },
+ {
+  "chapter": 9,
+  "front": "Number of curettage and electrodesiccation cycles?",
+  "back": "3",
+  "domain": "skin",
+  "id": 135
+ },
+ {
+  "chapter": 9,
+  "front": "Curettage reaches subcutaneous fat: next step?",
+  "back": "Convert to excision",
+  "domain": "skin",
+  "id": 136
+ },
+ {
+  "chapter": 9,
+  "front": "Tumors unsuitable for curettage?",
+  "back": "Recurrent, infiltrative, morpheaform, high-risk facial sites",
+  "domain": "skin",
+  "id": 137
+ },
+ {
+  "chapter": 9,
+  "front": "Difference between electrocautery and electrosurgery?",
+  "back": "Cautery passes heat only; electrosurgery passes current through tissue",
+  "domain": "skin",
+  "id": 138
+ },
+ {
+  "chapter": 9,
+  "front": "Fulguration technique?",
+  "back": "Tip held slightly off skin so a spark makes a shallow char",
+  "domain": "skin",
+  "id": 139
+ },
+ {
+  "chapter": 9,
+  "front": "Safest hemostasis tool with a pacemaker?",
+  "back": "Battery heat cautery, or bipolar forceps",
+  "domain": "skin",
+  "id": 140
+ },
+ {
+  "chapter": 9,
+  "front": "Protection from surgical smoke with warts?",
+  "back": "Smoke evacuator at source, fitted respirator, eye protection",
+  "domain": "skin",
+  "id": 141
+ },
+ {
+  "chapter": 9,
+  "front": "Fire precaution with alcohol antiseptic?",
+  "back": "Let dry completely, at least 3 minutes on hairless skin",
+  "domain": "skin",
+  "id": 142
+ },
+ {
+  "chapter": 9,
+  "front": "Treatment of a biopsy-proven morpheaform BCC on the nose?",
+  "back": "Mohs micrographic surgery",
+  "domain": "skin",
+  "id": 143
+ },
+ {
+  "chapter": 9,
+  "front": "Mimic to consider when a plantar wart resists therapy in older adult?",
+  "back": "Verrucous carcinoma or melanoma; biopsy",
+  "domain": "skin",
+  "id": 144
+ },
+ {
+  "chapter": 10,
+  "front": "Normal two-point discrimination at the fingertip?",
+  "back": "About 6 mm or less",
+  "domain": "skin",
+  "id": 145
+ },
+ {
+  "chapter": 10,
+  "front": "Irrigation fluid equivalent to saline?",
+  "back": "Drinkable tap water",
+  "domain": "skin",
+  "id": 146
+ },
+ {
+  "chapter": 10,
+  "front": "Syringe setup for wound irrigation pressure?",
+  "back": "35 mL syringe with 19 gauge catheter or needle",
+  "domain": "skin",
+  "id": 147
+ },
+ {
+  "chapter": 10,
+  "front": "LET gel components and dwell time?",
+  "back": "Lidocaine, epinephrine, tetracaine; about 20 to 30 minutes",
+  "domain": "skin",
+  "id": 148
+ },
+ {
+  "chapter": 10,
+  "front": "Tetanus booster interval for clean minor wound? (Laceration Repair)",
+  "back": "10 or more years since last dose",
+  "domain": "skin",
+  "id": 149
+ },
+ {
+  "chapter": 10,
+  "front": "Tetanus booster interval for other wounds? (Laceration Repair)",
+  "back": "5 or more years since last dose",
+  "domain": "skin",
+  "id": 150
+ },
+ {
+  "chapter": 10,
+  "front": "Tetanus immune globulin dose and indication?",
+  "back": "250 units IM; dirty wound with unknown or under 3 doses",
+  "domain": "skin",
+  "id": 151
+ },
+ {
+  "chapter": 10,
+  "front": "Rabies immune globulin dose?",
+  "back": "20 IU/kg infiltrated into and around the wound",
+  "domain": "skin",
+  "id": 152
+ },
+ {
+  "chapter": 10,
+  "front": "Rabies vaccine schedule for unvaccinated immunocompetent adult?",
+  "back": "Days 0, 3, 7, 14",
+  "domain": "skin",
+  "id": 153
+ },
+ {
+  "chapter": 10,
+  "front": "Antibiotic for mammalian bite prophylaxis?",
+  "back": "Amoxicillin-clavulanate 875/125 mg twice daily, 3 to 5 days",
+  "domain": "skin",
+  "id": 154
+ },
+ {
+  "chapter": 10,
+  "front": "Management of clenched fist injury?",
+  "back": "Leave open, radiograph, antibiotics, hand surgery",
+  "domain": "skin",
+  "id": 155
+ },
+ {
+  "chapter": 10,
+  "front": "First stitch for lip laceration?",
+  "back": "Align the vermilion border, marked before anesthesia",
+  "domain": "skin",
+  "id": 156
+ },
+ {
+  "chapter": 10,
+  "front": "Facial suture removal time? (Laceration Repair)",
+  "back": "3 to 5 days",
+  "domain": "skin",
+  "id": 157
+ },
+ {
+  "chapter": 10,
+  "front": "Leg suture removal time?",
+  "back": "10 to 14 days",
+  "domain": "skin",
+  "id": 158
+ },
+ {
+  "chapter": 10,
+  "front": "Why drain an auricular hematoma?",
+  "back": "To prevent cartilage necrosis and cauliflower ear",
+  "domain": "skin",
+  "id": 159
+ },
+ {
+  "chapter": 10,
+  "front": "Stitch for the tip of a triangular flap?",
+  "back": "Half-buried horizontal mattress",
+  "domain": "skin",
+  "id": 160
+ },
+ {
+  "chapter": 11,
+  "front": "Main treatment of a cutaneous abscess?",
+  "back": "Incision and drainage",
+  "domain": "skin",
+  "id": 161
+ },
+ {
+  "chapter": 11,
+  "front": "Usual organism in purulent skin infection?",
+  "back": "Staphylococcus aureus, often MRSA",
+  "domain": "skin",
+  "id": 162
+ },
+ {
+  "chapter": 11,
+  "front": "Usual organisms in nonpurulent cellulitis?",
+  "back": "Beta-hemolytic streptococci",
+  "domain": "skin",
+  "id": 163
+ },
+ {
+  "chapter": 11,
+  "front": "Warning signs of necrotizing infection?",
+  "back": "Pain out of proportion, bullae, crepitus, anesthesia, shock, rapid spread",
+  "domain": "skin",
+  "id": 164
+ },
+ {
+  "chapter": 11,
+  "front": "Ultrasound appearance of cellulitis?",
+  "back": "Cobblestone pattern of fluid between fat lobules",
+  "domain": "skin",
+  "id": 165
+ },
+ {
+  "chapter": 11,
+  "front": "Pulsatile swelling in a person who injects drugs?",
+  "back": "Possible pseudoaneurysm: do not incise; Doppler and vascular surgery",
+  "domain": "skin",
+  "id": 166
+ },
+ {
+  "chapter": 11,
+  "front": "Painful grouped vesicles on a fingertip?",
+  "back": "Herpetic whitlow; do not incise",
+  "domain": "skin",
+  "id": 167
+ },
+ {
+  "chapter": 11,
+  "front": "Oral MRSA agents for skin abscess?",
+  "back": "Trimethoprim-sulfamethoxazole, doxycycline, clindamycin",
+  "domain": "skin",
+  "id": 168
+ },
+ {
+  "chapter": 11,
+  "front": "Doxycycline adult dose?",
+  "back": "100 mg twice daily",
+  "domain": "skin",
+  "id": 169
+ },
+ {
+  "chapter": 11,
+  "front": "Key risk of trimethoprim-sulfamethoxazole with ACE inhibitor or spironolactone?",
+  "back": "Hyperkalemia",
+  "domain": "skin",
+  "id": 170
+ },
+ {
+  "chapter": 11,
+  "front": "Cellulitis duration when improving?",
+  "back": "5 days",
+  "domain": "skin",
+  "id": 171
+ },
+ {
+  "chapter": 11,
+  "front": "Cephalexin dose for cellulitis?",
+  "back": "500 mg 4 times daily",
+  "domain": "skin",
+  "id": 172
+ },
+ {
+  "chapter": 11,
+  "front": "Bartholin abscess treatment reducing recurrence?",
+  "back": "Word catheter for about 4 weeks",
+  "domain": "skin",
+  "id": 173
+ },
+ {
+  "chapter": 11,
+  "front": "Kanavel signs of flexor tenosynovitis?",
+  "back": "Flexed posture, fusiform swelling, sheath tenderness, pain on passive extension",
+  "domain": "skin",
+  "id": 174
+ },
+ {
+  "chapter": 11,
+  "front": "Decolonization for recurrent boils?",
+  "back": "5 days of intranasal mupirocin and chlorhexidine washes, launder linens",
+  "domain": "skin",
+  "id": 175
+ },
+ {
+  "chapter": 11,
+  "front": "When to reassess after abscess drainage?",
+  "back": "48 to 72 hours",
+  "domain": "skin",
+  "id": 176
+ },
+ {
+  "chapter": 12,
+  "front": "Which nail structure produces the plate?",
+  "back": "The nail matrix; its visible distal part is the lunula",
+  "domain": "skin",
+  "id": 177
+ },
+ {
+  "chapter": 12,
+  "front": "Fingernail growth rate",
+  "back": "About 3 mm per month; full regrowth 4 to 6 months",
+  "domain": "skin",
+  "id": 178
+ },
+ {
+  "chapter": 12,
+  "front": "Toenail growth rate",
+  "back": "About 1 to 1.5 mm per month; great toenail 12 to 18 months",
+  "domain": "skin",
+  "id": 179
+ },
+ {
+  "chapter": 12,
+  "front": "Maximum plain lidocaine dose",
+  "back": "4.5 mg/kg, up to 300 mg",
+  "domain": "skin",
+  "id": 180
+ },
+ {
+  "chapter": 12,
+  "front": "Maximum lidocaine with epinephrine dose",
+  "back": "7 mg/kg, up to 500 mg",
+  "domain": "skin",
+  "id": 181
+ },
+ {
+  "chapter": 12,
+  "front": "Digital tourniquet time limit",
+  "back": "About 15 to 20 minutes; document removal",
+  "domain": "skin",
+  "id": 182
+ },
+ {
+  "chapter": 12,
+  "front": "Phenol concentration for matricectomy",
+  "back": "80 to 88 percent, applied to a dry matrix recess",
+  "domain": "skin",
+  "id": 183
+ },
+ {
+  "chapter": 12,
+  "front": "Why dry the field before phenol?",
+  "back": "Blood dilutes and inactivates phenol",
+  "domain": "skin",
+  "id": 184
+ },
+ {
+  "chapter": 12,
+  "front": "Stage 3 ingrown toenail",
+  "back": "Granulation tissue with lateral fold overgrowth",
+  "domain": "skin",
+  "id": 185
+ },
+ {
+  "chapter": 12,
+  "front": "Best definitive treatment for recurrent ingrown toenail",
+  "back": "Partial nail avulsion with chemical matricectomy",
+  "domain": "skin",
+  "id": 186
+ },
+ {
+  "chapter": 12,
+  "front": "Painful subungual hematoma, intact plate and folds",
+  "back": "Nail trephination, regardless of hematoma size",
+  "domain": "skin",
+  "id": 187
+ },
+ {
+  "chapter": 12,
+  "front": "Child with nail plate above proximal fold after crush",
+  "back": "Suspect Seymour fracture; urgent referral",
+  "domain": "skin",
+  "id": 188
+ },
+ {
+  "chapter": 12,
+  "front": "Should herpetic whitlow be incised?",
+  "back": "No; give antivirals and cover the lesion",
+  "domain": "skin",
+  "id": 189
+ },
+ {
+  "chapter": 12,
+  "front": "First-line treatment of chronic paronychia",
+  "back": "Irritant avoidance, barrier protection and topical corticosteroid",
+  "domain": "skin",
+  "id": 190
+ },
+ {
+  "chapter": 12,
+  "front": "Terbinafine course for onychomycosis",
+  "back": "250 mg daily: 6 weeks fingernails, 12 weeks toenails",
+  "domain": "skin",
+  "id": 191
+ },
+ {
+  "chapter": 12,
+  "front": "Hutchinson sign",
+  "back": "Pigment spreading from nail onto the fold; concerning for melanoma",
+  "domain": "skin",
+  "id": 192
+ },
+ {
+  "chapter": 13,
+  "front": "Imaging for suspected wooden foreign body",
+  "back": "High-frequency linear ultrasound",
+  "domain": "skin",
+  "id": 193
+ },
+ {
+  "chapter": 13,
+  "front": "Which foreign bodies show on plain radiographs?",
+  "back": "Metal, gravel and most glass about 2 mm or larger",
+  "domain": "skin",
+  "id": 194
+ },
+ {
+  "chapter": 13,
+  "front": "Fishhook with the point already lying near the skin surface",
+  "back": "Advance-and-cut method",
+  "domain": "skin",
+  "id": 195
+ },
+ {
+  "chapter": 13,
+  "front": "Fishhook method that covers the barb",
+  "back": "Needle-cover technique with an 18-gauge needle",
+  "domain": "skin",
+  "id": 196
+ },
+ {
+  "chapter": 13,
+  "front": "Button battery in a nostril or ear",
+  "back": "Emergency removal; do not irrigate",
+  "domain": "skin",
+  "id": 197
+ },
+ {
+  "chapter": 13,
+  "front": "Living insect in ear with intact eardrum",
+  "back": "Kill with mineral oil or lidocaine before removal",
+  "domain": "skin",
+  "id": 198
+ },
+ {
+  "chapter": 13,
+  "front": "Tetanus booster interval, clean minor wound",
+  "back": "10 years or more since last dose",
+  "domain": "skin",
+  "id": 199
+ },
+ {
+  "chapter": 13,
+  "front": "Tetanus booster interval, other wounds",
+  "back": "5 years or more since last dose",
+  "domain": "skin",
+  "id": 200
+ },
+ {
+  "chapter": 13,
+  "front": "When to add tetanus immune globulin",
+  "back": "Dirty wound with under 3 or unknown doses, or with HIV or severe immunodeficiency",
+  "domain": "skin",
+  "id": 201
+ },
+ {
+  "chapter": 13,
+  "front": "Tetanus immune globulin prophylactic dose",
+  "back": "250 units intramuscularly",
+  "domain": "skin",
+  "id": 202
+ },
+ {
+  "chapter": 13,
+  "front": "Burn first aid",
+  "back": "Cool running water for 20 minutes, useful up to 3 hours",
+  "domain": "skin",
+  "id": 203
+ },
+ {
+  "chapter": 13,
+  "front": "Palm including fingers as body surface area",
+  "back": "About 1 percent",
+  "domain": "skin",
+  "id": 204
+ },
+ {
+  "chapter": 13,
+  "front": "Rule of nines: one leg",
+  "back": "18 percent in adults",
+  "domain": "skin",
+  "id": 205
+ },
+ {
+  "chapter": 13,
+  "front": "Burn features suggesting deep partial thickness",
+  "back": "Mottled, poor blanching, reduced sensation, healing over 3 weeks",
+  "domain": "skin",
+  "id": 206
+ },
+ {
+  "chapter": 13,
+  "front": "Lyme prophylaxis adult dose",
+  "back": "Doxycycline 200 mg once within 72 hours of a high-risk tick removal",
+  "domain": "skin",
+  "id": 207
+ },
+ {
+  "chapter": 13,
+  "front": "High-pressure injection injury of finger",
+  "back": "Emergency hand surgery referral even with tiny wound",
+  "domain": "skin",
+  "id": 208
+ },
+ {
+  "chapter": 14,
+  "front": "Four rotator cuff muscles",
+  "back": "Supraspinatus, infraspinatus, teres minor, subscapularis",
+  "domain": "musculoskeletal",
+  "id": 209
+ },
+ {
+  "chapter": 14,
+  "front": "Loss of active and passive external rotation suggests",
+  "back": "Adhesive capsulitis or glenohumeral osteoarthritis",
+  "domain": "musculoskeletal",
+  "id": 210
+ },
+ {
+  "chapter": 14,
+  "front": "Lost active but preserved passive motion suggests",
+  "back": "Rotator cuff tear or nerve lesion",
+  "domain": "musculoskeletal",
+  "id": 211
+ },
+ {
+  "chapter": 14,
+  "front": "Painful arc range in subacromial disease",
+  "back": "About 60 to 120 degrees of abduction",
+  "domain": "musculoskeletal",
+  "id": 212
+ },
+ {
+  "chapter": 14,
+  "front": "Test for subscapularis",
+  "back": "Belly press or lift-off test",
+  "domain": "musculoskeletal",
+  "id": 213
+ },
+ {
+  "chapter": 14,
+  "front": "Test for AC joint pain",
+  "back": "Cross-body adduction",
+  "domain": "musculoskeletal",
+  "id": 214
+ },
+ {
+  "chapter": 14,
+  "front": "Acute traumatic full-thickness cuff tear",
+  "back": "Prompt surgical referral, not injection",
+  "domain": "musculoskeletal",
+  "id": 215
+ },
+ {
+  "chapter": 14,
+  "front": "Glenohumeral steroid dose",
+  "back": "Triamcinolone or methylprednisolone 40 mg",
+  "domain": "musculoskeletal",
+  "id": 216
+ },
+ {
+  "chapter": 14,
+  "front": "AC joint injection dose",
+  "back": "10 to 20 mg steroid in about 1 mL",
+  "domain": "musculoskeletal",
+  "id": 217
+ },
+ {
+  "chapter": 14,
+  "front": "Posterior glenohumeral landmark",
+  "back": "2 cm inferior and 1 cm medial to posterolateral acromion, toward coracoid",
+  "domain": "musculoskeletal",
+  "id": 218
+ },
+ {
+  "chapter": 14,
+  "front": "Frozen shoulder risk factors",
+  "back": "Diabetes and thyroid disease",
+  "domain": "musculoskeletal",
+  "id": 219
+ },
+ {
+  "chapter": 14,
+  "front": "Steroid injection before planned arthroplasty",
+  "back": "Avoid within 3 months",
+  "domain": "musculoskeletal",
+  "id": 220
+ },
+ {
+  "chapter": 14,
+  "front": "Glucose effect of joint steroid injection",
+  "back": "May rise for 1 to 5 days; monitor more often",
+  "domain": "musculoskeletal",
+  "id": 221
+ },
+ {
+  "chapter": 14,
+  "front": "Usual limit for steroid injections at one site",
+  "back": "3 to 4 per year, at least 3 months apart",
+  "domain": "musculoskeletal",
+  "id": 222
+ },
+ {
+  "chapter": 14,
+  "front": "Synovial WBC strongly suggesting septic arthritis",
+  "back": "Above 50,000 per microliter",
+  "domain": "musculoskeletal",
+  "id": 223
+ },
+ {
+  "chapter": 14,
+  "front": "Do crystals exclude joint infection?",
+  "back": "No; culture the fluid",
+  "domain": "musculoskeletal",
+  "id": 224
+ },
+ {
+  "chapter": 15,
+  "front": "Lateral epicondylopathy first-line care",
+  "back": "Activity modification and progressive loading exercise",
+  "domain": "musculoskeletal",
+  "id": 225
+ },
+ {
+  "chapter": 15,
+  "front": "Long-term effect of steroid for tennis elbow",
+  "back": "Higher recurrence and worse 1-year outcomes",
+  "domain": "musculoskeletal",
+  "id": 226
+ },
+ {
+  "chapter": 15,
+  "front": "Nerve at risk near medial epicondyle",
+  "back": "Ulnar nerve",
+  "domain": "musculoskeletal",
+  "id": 227
+ },
+ {
+  "chapter": 15,
+  "front": "Elbow aspiration landmark",
+  "back": "Center of triangle: lateral epicondyle, olecranon, radial head",
+  "domain": "musculoskeletal",
+  "id": 228
+ },
+ {
+  "chapter": 15,
+  "front": "Warm red olecranon bursa",
+  "back": "Aspirate for Gram stain and culture before antibiotics",
+  "domain": "musculoskeletal",
+  "id": 229
+ },
+ {
+  "chapter": 15,
+  "front": "Most common organism in septic bursitis",
+  "back": "Staphylococcus aureus",
+  "domain": "musculoskeletal",
+  "id": 230
+ },
+ {
+  "chapter": 15,
+  "front": "Carpal tunnel injection entry",
+  "back": "Ulnar to palmaris longus at the distal wrist crease, angled distally",
+  "domain": "musculoskeletal",
+  "id": 231
+ },
+ {
+  "chapter": 15,
+  "front": "Why is the palm spared in carpal tunnel syndrome?",
+  "back": "Palmar cutaneous branch runs outside the tunnel",
+  "domain": "musculoskeletal",
+  "id": 232
+ },
+ {
+  "chapter": 15,
+  "front": "Thenar atrophy with constant numbness",
+  "back": "Refer for carpal tunnel release",
+  "domain": "musculoskeletal",
+  "id": 233
+ },
+ {
+  "chapter": 15,
+  "front": "Tendons in de Quervain tenosynovitis",
+  "back": "Abductor pollicis longus and extensor pollicis brevis",
+  "domain": "musculoskeletal",
+  "id": 234
+ },
+ {
+  "chapter": 15,
+  "front": "Common cause of failed de Quervain injection",
+  "back": "Separate subcompartment for extensor pollicis brevis",
+  "domain": "musculoskeletal",
+  "id": 235
+ },
+ {
+  "chapter": 15,
+  "front": "Pulley involved in trigger finger",
+  "back": "A1 pulley at the metacarpal head",
+  "domain": "musculoskeletal",
+  "id": 236
+ },
+ {
+  "chapter": 15,
+  "front": "Needle moves with finger flexion during injection",
+  "back": "Tip is in tendon; withdraw slightly",
+  "domain": "musculoskeletal",
+  "id": 237
+ },
+ {
+  "chapter": 15,
+  "front": "Snuffbox tenderness with normal radiograph",
+  "back": "Thumb spica; repeat imaging in 10 to 14 days or MRI",
+  "domain": "musculoskeletal",
+  "id": 238
+ },
+ {
+  "chapter": 15,
+  "front": "Kanavel signs",
+  "back": "Fusiform swelling, flexed posture, sheath tenderness, pain on passive extension",
+  "domain": "musculoskeletal",
+  "id": 239
+ },
+ {
+  "chapter": 15,
+  "front": "Ganglion aspiration outcome",
+  "back": "Relief is common but recurrence often exceeds half",
+  "domain": "musculoskeletal",
+  "id": 240
+ },
+ {
+  "chapter": 16,
+  "front": "Ottawa knee rule age criterion",
+  "back": "55 years or older",
+  "domain": "musculoskeletal",
+  "id": 241
+ },
+ {
+  "chapter": 16,
+  "front": "Superolateral knee aspiration entry",
+  "back": "1 cm above and 1 cm lateral to superolateral patella",
+  "domain": "musculoskeletal",
+  "id": 242
+ },
+ {
+  "chapter": 16,
+  "front": "Normal synovial white cell count",
+  "back": "Fewer than 200 per microliter",
+  "domain": "musculoskeletal",
+  "id": 243
+ },
+ {
+  "chapter": 16,
+  "front": "Noninflammatory synovial fluid",
+  "back": "Under 2,000 white cells per microliter",
+  "domain": "musculoskeletal",
+  "id": 244
+ },
+ {
+  "chapter": 16,
+  "front": "Urate crystal appearance",
+  "back": "Needle-shaped, negatively birefringent, yellow when parallel to the compensator slow axis",
+  "domain": "musculoskeletal",
+  "id": 245
+ },
+ {
+  "chapter": 16,
+  "front": "Calcium pyrophosphate crystal appearance",
+  "back": "Rhomboid, weakly positive, blue when parallel to the compensator slow axis",
+  "domain": "musculoskeletal",
+  "id": 246
+ },
+ {
+  "chapter": 16,
+  "front": "Fat droplets floating on aspirated blood",
+  "back": "Lipohemarthrosis: intra-articular fracture",
+  "domain": "musculoskeletal",
+  "id": 247
+ },
+ {
+  "chapter": 16,
+  "front": "Warfarin and knee aspiration",
+  "back": "Continue when INR is therapeutic",
+  "domain": "musculoskeletal",
+  "id": 248
+ },
+ {
+  "chapter": 16,
+  "front": "Febrile swollen prosthetic knee",
+  "back": "Urgent orthopedic contact; no antibiotics before aspiration",
+  "domain": "musculoskeletal",
+  "id": 249
+ },
+ {
+  "chapter": 16,
+  "front": "Weight loss that improves knee osteoarthritis",
+  "back": "At least 5 percent of body weight",
+  "domain": "musculoskeletal",
+  "id": 250
+ },
+ {
+  "chapter": 16,
+  "front": "ACR stance on hyaluronic acid for knee osteoarthritis",
+  "back": "Conditionally recommends against",
+  "domain": "musculoskeletal",
+  "id": 251
+ },
+ {
+  "chapter": 16,
+  "front": "Hip joint injection requirement",
+  "back": "Ultrasound or fluoroscopic guidance",
+  "domain": "musculoskeletal",
+  "id": 252
+ },
+ {
+  "chapter": 16,
+  "front": "Main pathology in greater trochanteric pain syndrome",
+  "back": "Gluteus medius and minimus tendinopathy",
+  "domain": "musculoskeletal",
+  "id": 253
+ },
+ {
+  "chapter": 16,
+  "front": "First-line care for trochanteric pain",
+  "back": "Load education and gluteal strengthening",
+  "domain": "musculoskeletal",
+  "id": 254
+ },
+ {
+  "chapter": 16,
+  "front": "Urate target in recurrent gout",
+  "back": "Below 6 mg/dL",
+  "domain": "musculoskeletal",
+  "id": 255
+ },
+ {
+  "chapter": 16,
+  "front": "Hot knee with high white count",
+  "back": "Admit, culture, start antibiotics and drain",
+  "domain": "musculoskeletal",
+  "id": 256
+ },
+ {
+  "chapter": 17,
+  "front": "Ottawa ankle film criteria: where must bone tenderness be?",
+  "back": "Distal 6 cm of posterior edge or tip of either malleolus (or unable to bear weight for 4 steps)",
+  "domain": "musculoskeletal",
+  "id": 257
+ },
+ {
+  "chapter": 17,
+  "front": "Ottawa foot rule tender sites",
+  "back": "Base of fifth metatarsal or navicular with midfoot pain, or inability to take 4 steps",
+  "domain": "musculoskeletal",
+  "id": 258
+ },
+ {
+  "chapter": 17,
+  "front": "Sign suggesting Lisfranc injury",
+  "back": "Plantar arch bruising with midfoot pain; get weight-bearing films and refer",
+  "domain": "musculoskeletal",
+  "id": 259
+ },
+ {
+  "chapter": 17,
+  "front": "Abnormal ankle-brachial index for peripheral arterial disease",
+  "back": "0.90 or lower; above 1.40 suggests noncompressible arteries",
+  "domain": "musculoskeletal",
+  "id": 260
+ },
+ {
+  "chapter": 17,
+  "front": "Anteromedial ankle aspiration landmark",
+  "back": "Soft spot between tibialis anterior tendon and medial malleolus at the joint line",
+  "domain": "musculoskeletal",
+  "id": 261
+ },
+ {
+  "chapter": 17,
+  "front": "First MTP injection approach",
+  "back": "Dorsomedial, medial to extensor hallucis longus, with traction and a 25-gauge needle",
+  "domain": "musculoskeletal",
+  "id": 262
+ },
+ {
+  "chapter": 17,
+  "front": "Monosodium urate crystals on polarized light",
+  "back": "Needle shaped, negatively birefringent",
+  "domain": "musculoskeletal",
+  "id": 263
+ },
+ {
+  "chapter": 17,
+  "front": "CPPD crystals on polarized light",
+  "back": "Rhomboid, weakly positively birefringent",
+  "domain": "musculoskeletal",
+  "id": 264
+ },
+ {
+  "chapter": 17,
+  "front": "Approach for plantar fascia injection",
+  "back": "Medial, avoiding the fat pad; risks fascia rupture and fat pad atrophy",
+  "domain": "musculoskeletal",
+  "id": 265
+ },
+ {
+  "chapter": 17,
+  "front": "Most common site of Morton neuroma",
+  "back": "Third web space; inject from the dorsum",
+  "domain": "musculoskeletal",
+  "id": 266
+ },
+ {
+  "chapter": 17,
+  "front": "Should glucocorticoid be injected near the Achilles tendon?",
+  "back": "No, because of rupture risk",
+  "domain": "musculoskeletal",
+  "id": 267
+ },
+ {
+  "chapter": 17,
+  "front": "Positive Thompson test",
+  "back": "No plantar flexion with calf squeeze, indicating complete Achilles rupture",
+  "domain": "musculoskeletal",
+  "id": 268
+ },
+ {
+  "chapter": 17,
+  "front": "Nerves of the ankle block",
+  "back": "Tibial, deep peroneal, superficial peroneal, sural, saphenous",
+  "domain": "musculoskeletal",
+  "id": 269
+ },
+ {
+  "chapter": 17,
+  "front": "Posterior tibial nerve landmark",
+  "back": "Behind the medial malleolus, just posterior to the posterior tibial artery",
+  "domain": "musculoskeletal",
+  "id": 270
+ },
+ {
+  "chapter": 17,
+  "front": "Meaning of probe-to-bone in a diabetic ulcer",
+  "back": "Raises likelihood of osteomyelitis; image and involve specialists",
+  "domain": "musculoskeletal",
+  "id": 271
+ },
+ {
+  "chapter": 17,
+  "front": "Hot swollen neuropathic foot with intact skin",
+  "back": "Treat as Charcot neuroarthropathy until excluded: offload, radiograph, refer",
+  "domain": "musculoskeletal",
+  "id": 272
+ },
+ {
+  "chapter": 18,
+  "front": "Common timing of definitive cast after acute fracture",
+  "back": "About 3 to 7 days, once swelling settles",
+  "domain": "musculoskeletal",
+  "id": 273
+ },
+ {
+  "chapter": 18,
+  "front": "Water temperature for splinting",
+  "back": "Cool or room temperature, to avoid thermal burns",
+  "domain": "musculoskeletal",
+  "id": 274
+ },
+ {
+  "chapter": 18,
+  "front": "Hand position of protective immobilization",
+  "back": "Wrist extended 20 to 30 degrees, MCP flexed 70 to 90 degrees, IP joints straight",
+  "domain": "musculoskeletal",
+  "id": 275
+ },
+ {
+  "chapter": 18,
+  "front": "Salter-Harris type III",
+  "back": "Through physis and epiphysis into the joint",
+  "domain": "musculoskeletal",
+  "id": 276
+ },
+ {
+  "chapter": 18,
+  "front": "Elbow posterior fat pad after trauma",
+  "back": "Indicates effusion and likely occult fracture",
+  "domain": "musculoskeletal",
+  "id": 277
+ },
+ {
+  "chapter": 18,
+  "front": "Snuffbox tenderness with normal films",
+  "back": "Thumb spica; repeat imaging in 10 to 14 days or early MRI",
+  "domain": "musculoskeletal",
+  "id": 278
+ },
+ {
+  "chapter": 18,
+  "front": "Mallet finger treatment",
+  "back": "Continuous distal joint extension splint 6 to 8 weeks",
+  "domain": "musculoskeletal",
+  "id": 279
+ },
+ {
+  "chapter": 18,
+  "front": "Acceptable rotation in metacarpal fractures",
+  "back": "None; malrotation requires referral",
+  "domain": "musculoskeletal",
+  "id": 280
+ },
+ {
+  "chapter": 18,
+  "front": "Jones fracture management",
+  "back": "Non-weight-bearing 6 to 8 weeks or surgical referral",
+  "domain": "musculoskeletal",
+  "id": 281
+ },
+ {
+  "chapter": 18,
+  "front": "Fifth metatarsal tuberosity avulsion",
+  "back": "Hard-soled shoe or boot, weight bearing as tolerated",
+  "domain": "musculoskeletal",
+  "id": 282
+ },
+ {
+  "chapter": 18,
+  "front": "Pediatric distal radius buckle fracture",
+  "back": "Removable splint about 3 weeks; routine repeat films usually unnecessary",
+  "domain": "musculoskeletal",
+  "id": 283
+ },
+ {
+  "chapter": 18,
+  "front": "Distal radius referral thresholds",
+  "back": "Dorsal tilt over about 10 degrees, shortening over 3 mm, joint step 2 mm or more",
+  "domain": "musculoskeletal",
+  "id": 284
+ },
+ {
+  "chapter": 18,
+  "front": "Key signs of compartment syndrome",
+  "back": "Pain out of proportion and pain with passive stretch; pulses may persist",
+  "domain": "musculoskeletal",
+  "id": 285
+ },
+ {
+  "chapter": 18,
+  "front": "First action for suspected compartment syndrome under cast",
+  "back": "Split cast and all padding to skin, limb at heart level, emergency surgical transfer",
+  "domain": "musculoskeletal",
+  "id": 286
+ },
+ {
+  "chapter": 18,
+  "front": "Midshaft clavicle referral features",
+  "back": "Shortening 2 cm or more, skin tenting, open injury, neurovascular compromise",
+  "domain": "musculoskeletal",
+  "id": 287
+ },
+ {
+  "chapter": 18,
+  "front": "Follow-up after low-energy fracture in older adult",
+  "back": "Osteoporosis evaluation and fall-risk assessment",
+  "domain": "musculoskeletal",
+  "id": 288
+ },
+ {
+  "chapter": 19,
+  "front": "Red flags of cauda equina syndrome",
+  "back": "Urinary retention or incontinence, saddle anesthesia, bowel dysfunction, bilateral or progressive leg weakness",
+  "domain": "musculoskeletal",
+  "id": 289
+ },
+ {
+  "chapter": 19,
+  "front": "Routine imaging for low back pain without red flags",
+  "back": "Not recommended in the first 6 weeks",
+  "domain": "musculoskeletal",
+  "id": 290
+ },
+ {
+  "chapter": 19,
+  "front": "Root for patellar reflex",
+  "back": "Mainly L4",
+  "domain": "musculoskeletal",
+  "id": 291
+ },
+ {
+  "chapter": 19,
+  "front": "Root for great toe extension",
+  "back": "L5",
+  "domain": "musculoskeletal",
+  "id": 292
+ },
+ {
+  "chapter": 19,
+  "front": "Root for Achilles reflex and plantar flexion",
+  "back": "S1",
+  "domain": "musculoskeletal",
+  "id": 293
+ },
+ {
+  "chapter": 19,
+  "front": "C7 motor, reflex and sensory findings",
+  "back": "Elbow extension, triceps reflex, middle finger",
+  "domain": "musculoskeletal",
+  "id": 294
+ },
+ {
+  "chapter": 19,
+  "front": "Positive straight leg raise",
+  "back": "Radiating leg pain typically between 30 and 70 degrees of hip flexion",
+  "domain": "musculoskeletal",
+  "id": 295
+ },
+ {
+  "chapter": 19,
+  "front": "Signs of cervical myelopathy",
+  "back": "Clumsy hands, gait imbalance, hyperreflexia, Hoffmann sign, Babinski response",
+  "domain": "musculoskeletal",
+  "id": 296
+ },
+ {
+  "chapter": 19,
+  "front": "Systemic glucocorticoids for nonspecific low back pain",
+  "back": "Not recommended",
+  "domain": "musculoskeletal",
+  "id": 297
+ },
+ {
+  "chapter": 19,
+  "front": "Features of a myofascial trigger point",
+  "back": "Taut band, tender nodule, referred pain, local twitch response",
+  "domain": "musculoskeletal",
+  "id": 298
+ },
+ {
+  "chapter": 19,
+  "front": "Glucocorticoid in routine trigger point injection",
+  "back": "No clear added benefit; risks atrophy and depigmentation",
+  "domain": "musculoskeletal",
+  "id": 299
+ },
+ {
+  "chapter": 19,
+  "front": "Technique to avoid pneumothorax at the trapezius",
+  "back": "Pinch and lift muscle; needle parallel to the chest wall",
+  "domain": "musculoskeletal",
+  "id": 300
+ },
+ {
+  "chapter": 19,
+  "front": "Maximum plain lidocaine dose for trigger point injections",
+  "back": "About 4.5 mg/kg, up to 300 mg",
+  "domain": "musculoskeletal",
+  "id": 301
+ },
+ {
+  "chapter": 19,
+  "front": "Greater occipital nerve landmark",
+  "back": "One third from occipital protuberance to mastoid, medial to occipital artery",
+  "domain": "musculoskeletal",
+  "id": 302
+ },
+ {
+  "chapter": 19,
+  "front": "Early signs of local anesthetic toxicity",
+  "back": "Perioral numbness, metallic taste, tinnitus, agitation or confusion",
+  "domain": "musculoskeletal",
+  "id": 303
+ },
+ {
+  "chapter": 19,
+  "front": "Initial lipid emulsion bolus for anesthetic toxicity",
+  "back": "20% lipid, about 1.5 mL/kg under 70 kg, about 100 mL if larger",
+  "domain": "musculoskeletal",
+  "id": 304
+ },
+ {
+  "chapter": 20,
+  "front": "USPSTF 2018 screening ages 21 to 29",
+  "back": "Cytology every 3 years",
+  "domain": "womens_health",
+  "id": 305
+ },
+ {
+  "chapter": 20,
+  "front": "USPSTF 2018 options ages 30 to 65",
+  "back": "Cytology every 3 years, HPV alone every 5 years, or cotest every 5 years",
+  "domain": "womens_health",
+  "id": 306
+ },
+ {
+  "chapter": 20,
+  "front": "Cervical screening before age 21",
+  "back": "Not recommended regardless of sexual activity",
+  "domain": "womens_health",
+  "id": 307
+ },
+ {
+  "chapter": 20,
+  "front": "Criteria to stop screening after 65",
+  "back": "3 negative cytology or 2 negative HPV-based tests in 10 years, recent, and no high-grade history",
+  "domain": "womens_health",
+  "id": 308
+ },
+ {
+  "chapter": 20,
+  "front": "Surveillance after CIN2 or worse",
+  "back": "At least 25 years",
+  "domain": "womens_health",
+  "id": 309
+ },
+ {
+  "chapter": 20,
+  "front": "Screening after total hysterectomy, benign disease, no CIN2+",
+  "back": "Stop",
+  "domain": "womens_health",
+  "id": 310
+ },
+ {
+  "chapter": 20,
+  "front": "ASCCP immediate CIN3+ risk for colposcopy",
+  "back": "4 percent or more",
+  "domain": "womens_health",
+  "id": 311
+ },
+ {
+  "chapter": 20,
+  "front": "Expedited treatment preferred at what CIN3+ risk?",
+  "back": "60 percent or higher, nonpregnant, age 25 or older",
+  "domain": "womens_health",
+  "id": 312
+ },
+ {
+  "chapter": 20,
+  "front": "HPV 16 positive with normal cytology",
+  "back": "Colposcopy",
+  "domain": "womens_health",
+  "id": 313
+ },
+ {
+  "chapter": 20,
+  "front": "ASC-H or HSIL cytology",
+  "back": "Colposcopy regardless of HPV result",
+  "domain": "womens_health",
+  "id": 314
+ },
+ {
+  "chapter": 20,
+  "front": "Atypical glandular cells at age 35 or older",
+  "back": "Colposcopy, endocervical and endometrial sampling (if not pregnant)",
+  "domain": "womens_health",
+  "id": 315
+ },
+ {
+  "chapter": 20,
+  "front": "LSIL at ages 21 to 24",
+  "back": "Repeat cytology in about 1 year",
+  "domain": "womens_health",
+  "id": 316
+ },
+ {
+  "chapter": 20,
+  "front": "Procedure contraindicated at colposcopy in pregnancy",
+  "back": "Endocervical curettage",
+  "domain": "womens_health",
+  "id": 317
+ },
+ {
+  "chapter": 20,
+  "front": "Acetic acid concentration in colposcopy",
+  "back": "3 to 5 percent",
+  "domain": "womens_health",
+  "id": 318
+ },
+ {
+  "chapter": 20,
+  "front": "Visible suspicious cervical lesion with negative screening",
+  "back": "Biopsy or urgent specialist evaluation",
+  "domain": "womens_health",
+  "id": 319
+ },
+ {
+  "chapter": 20,
+  "front": "Unsatisfactory cytology without HPV result",
+  "back": "Repeat in 2 to 4 months",
+  "domain": "womens_health",
+  "id": 320
+ },
+ {
+  "chapter": 21,
+  "front": "Approved duration of copper T380A",
+  "back": "10 years",
+  "domain": "womens_health",
+  "id": 321
+ },
+ {
+  "chapter": 21,
+  "front": "Approved contraceptive duration of 52-mg LNG IUD",
+  "back": "Up to 8 years",
+  "domain": "womens_health",
+  "id": 322
+ },
+ {
+  "chapter": 21,
+  "front": "Durations of 19.5-mg and 13.5-mg LNG IUDs",
+  "back": "5 years and 3 years",
+  "domain": "womens_health",
+  "id": 323
+ },
+ {
+  "chapter": 21,
+  "front": "IUD use in adolescents and nulliparas",
+  "back": "Acceptable; not a contraindication",
+  "domain": "womens_health",
+  "id": 324
+ },
+ {
+  "chapter": 21,
+  "front": "Infection conditions that bar IUD insertion",
+  "back": "Current PID, purulent cervicitis, known chlamydia or gonorrhea, puerperal or postabortion sepsis",
+  "domain": "womens_health",
+  "id": 325
+ },
+ {
+  "chapter": 21,
+  "front": "Antibiotic prophylaxis for IUD insertion",
+  "back": "Not routinely recommended",
+  "domain": "womens_health",
+  "id": 326
+ },
+ {
+  "chapter": 21,
+  "front": "Backup after LNG IUD placed over 7 days after menses began",
+  "back": "7 days",
+  "domain": "womens_health",
+  "id": 327
+ },
+ {
+  "chapter": 21,
+  "front": "Most effective emergency contraception",
+  "back": "Copper IUD within 5 days of unprotected intercourse",
+  "domain": "womens_health",
+  "id": 328
+ },
+ {
+  "chapter": 21,
+  "front": "Typical uterine sound depth",
+  "back": "About 6 to 9 cm",
+  "domain": "womens_health",
+  "id": 329
+ },
+ {
+  "chapter": 21,
+  "front": "Approximate IUD perforation risk",
+  "back": "1 to 2 per 1,000; higher postpartum and breastfeeding",
+  "domain": "womens_health",
+  "id": 330
+ },
+ {
+  "chapter": 21,
+  "front": "Missing IUD threads and empty uterus on ultrasound",
+  "back": "Obtain abdominal and pelvic radiograph",
+  "domain": "womens_health",
+  "id": 331
+ },
+ {
+  "chapter": 21,
+  "front": "PID with IUD in place",
+  "back": "Treat; keep device and reassess in 48 to 72 hours",
+  "domain": "womens_health",
+  "id": 332
+ },
+ {
+  "chapter": 21,
+  "front": "Actinomyces on cytology, asymptomatic IUD user",
+  "back": "No antibiotics or removal",
+  "domain": "womens_health",
+  "id": 333
+ },
+ {
+  "chapter": 21,
+  "front": "Early pregnancy with IUD and visible threads",
+  "back": "Exclude ectopic, counsel and remove the device",
+  "domain": "womens_health",
+  "id": 334
+ },
+ {
+  "chapter": 21,
+  "front": "Concern before mid-cycle IUD removal",
+  "back": "Intercourse in past 7 days can cause pregnancy",
+  "domain": "womens_health",
+  "id": 335
+ },
+ {
+  "chapter": 22,
+  "front": "Contraceptive implant: hormone and amount",
+  "back": "Etonogestrel 68 mg in one radiopaque rod",
+  "domain": "womens_health",
+  "id": 336
+ },
+ {
+  "chapter": 22,
+  "front": "Implant rod dimensions",
+  "back": "4 cm long, 2 mm in diameter",
+  "domain": "womens_health",
+  "id": 337
+ },
+ {
+  "chapter": 22,
+  "front": "Labeled US implant duration since 2026",
+  "back": "Up to 5 years",
+  "domain": "womens_health",
+  "id": 338
+ },
+ {
+  "chapter": 22,
+  "front": "Implant insertion distance from medial epicondyle",
+  "back": "8 to 10 cm proximal",
+  "domain": "womens_health",
+  "id": 339
+ },
+ {
+  "chapter": 22,
+  "front": "Implant position relative to biceps-triceps sulcus",
+  "back": "3 to 5 cm posterior (below), over the triceps",
+  "domain": "womens_health",
+  "id": 340
+ },
+ {
+  "chapter": 22,
+  "front": "US MEC category 4 condition for the implant",
+  "back": "Current breast cancer",
+  "domain": "womens_health",
+  "id": 341
+ },
+ {
+  "chapter": 22,
+  "front": "Drugs that reduce implant effectiveness",
+  "back": "Rifampin, carbamazepine, phenytoin, St. John's wort",
+  "domain": "womens_health",
+  "id": 342
+ },
+ {
+  "chapter": 22,
+  "front": "Backup needed if implant placed outside first 5 days of menses",
+  "back": "7 days of abstinence or condoms",
+  "domain": "womens_health",
+  "id": 343
+ },
+ {
+  "chapter": 22,
+  "front": "Required check immediately after implant insertion",
+  "back": "Palpation of the rod by both clinician and patient",
+  "domain": "womens_health",
+  "id": 344
+ },
+ {
+  "chapter": 22,
+  "front": "Nonpalpable implant: first imaging test",
+  "back": "High-frequency linear ultrasound, 10 MHz or higher",
+  "domain": "womens_health",
+  "id": 345
+ },
+ {
+  "chapter": 22,
+  "front": "Removal incision for a palpable implant",
+  "back": "About 2 mm, longitudinal, at the distal tip",
+  "domain": "womens_health",
+  "id": 346
+ },
+ {
+  "chapter": 22,
+  "front": "Removed implant shorter than 4 cm means",
+  "back": "Retained fragment needing localization and removal",
+  "domain": "womens_health",
+  "id": 347
+ },
+ {
+  "chapter": 22,
+  "front": "NSAID course for implant-related bleeding",
+  "back": "5 to 7 days",
+  "domain": "womens_health",
+  "id": 348
+ },
+ {
+  "chapter": 22,
+  "front": "Option for implant bleeding if estrogen eligible",
+  "back": "Low-dose combined pill or estrogen for 10 to 20 days",
+  "domain": "womens_health",
+  "id": 349
+ },
+ {
+  "chapter": 22,
+  "front": "Fertility after implant removal",
+  "back": "Returns quickly, often within weeks",
+  "domain": "womens_health",
+  "id": 350
+ },
+ {
+  "chapter": 23,
+  "front": "Postmenopausal endometrial thickness that makes cancer unlikely",
+  "back": "4 mm or less, but skip biopsy only for a single episode, low risk and reliable follow-up",
+  "domain": "womens_health",
+  "id": 351
+ },
+ {
+  "chapter": 23,
+  "front": "Age for endometrial sampling with abnormal premenopausal bleeding",
+  "back": "45 years or older, or younger with risk factors",
+  "domain": "womens_health",
+  "id": 352
+ },
+ {
+  "chapter": 23,
+  "front": "Key contraindication to endometrial biopsy",
+  "back": "Possible or desired intrauterine pregnancy",
+  "domain": "womens_health",
+  "id": 353
+ },
+ {
+  "chapter": 23,
+  "front": "Endometrial biopsy catheter diameter",
+  "back": "About 3 mm",
+  "domain": "womens_health",
+  "id": 354
+ },
+ {
+  "chapter": 23,
+  "front": "Meaning of an insufficient sample with persistent bleeding",
+  "back": "Not a normal result; pursue hysteroscopy",
+  "domain": "womens_health",
+  "id": 355
+ },
+ {
+  "chapter": 23,
+  "front": "Atypical endometrial hyperplasia management",
+  "back": "Gynecology referral; usually hysterectomy after childbearing",
+  "domain": "womens_health",
+  "id": 356
+ },
+ {
+  "chapter": 23,
+  "front": "Hyperplasia without atypia treatment",
+  "back": "Progestin, often levonorgestrel intrauterine device, with repeat sampling",
+  "domain": "womens_health",
+  "id": 357
+ },
+ {
+  "chapter": 23,
+  "front": "Pessary fit check",
+  "back": "About one fingerbreadth between device and vaginal wall",
+  "domain": "womens_health",
+  "id": 358
+ },
+ {
+  "chapter": 23,
+  "front": "First-year pessary follow-up interval after initial check",
+  "back": "About every 3 months",
+  "domain": "womens_health",
+  "id": 359
+ },
+ {
+  "chapter": 23,
+  "front": "Management of pessary erosion",
+  "back": "Leave out 2 to 4 weeks, vaginal estrogen, reexamine",
+  "domain": "womens_health",
+  "id": 360
+ },
+ {
+  "chapter": 23,
+  "front": "Biopsy site for a vulvar ulcer",
+  "back": "Ulcer edge with adjacent normal-appearing skin",
+  "domain": "womens_health",
+  "id": 361
+ },
+ {
+  "chapter": 23,
+  "front": "Lichen sclerosus first-line treatment",
+  "back": "Clobetasol 0.05 percent ointment",
+  "domain": "womens_health",
+  "id": 362
+ },
+ {
+  "chapter": 23,
+  "front": "Word catheter duration",
+  "back": "At least 4 weeks",
+  "domain": "womens_health",
+  "id": 363
+ },
+ {
+  "chapter": 23,
+  "front": "TCA strength for genital warts",
+  "back": "80 to 90 percent",
+  "domain": "womens_health",
+  "id": 364
+ },
+ {
+  "chapter": 23,
+  "front": "Wart agents to avoid in pregnancy",
+  "back": "Podofilox and podophyllin",
+  "domain": "womens_health",
+  "id": 365
+ },
+ {
+  "chapter": 24,
+  "front": "Medicaid sterilization consent rules",
+  "back": "Age 21 or older; 30 to 180 days between consent and surgery",
+  "domain": "urology",
+  "id": 366
+ },
+ {
+  "chapter": 24,
+  "front": "Pregnancy risk after vasectomy clearance",
+  "back": "About 1 in 2,000",
+  "domain": "urology",
+  "id": 367
+ },
+ {
+  "chapter": 24,
+  "front": "Vasectomy approach with fewer hematomas and infections",
+  "back": "No-scalpel technique",
+  "domain": "urology",
+  "id": 368
+ },
+ {
+  "chapter": 24,
+  "front": "Most effective vas occlusion",
+  "back": "Mucosal cautery with fascial interposition",
+  "domain": "urology",
+  "id": 369
+ },
+ {
+  "chapter": 24,
+  "front": "Timing of postvasectomy semen analysis",
+  "back": "As early as 8 weeks after surgery",
+  "domain": "urology",
+  "id": 370
+ },
+ {
+  "chapter": 24,
+  "front": "Vasectomy clearance criterion",
+  "back": "Azoospermia or nonmotile sperm of 100,000 per mL or fewer",
+  "domain": "urology",
+  "id": 371
+ },
+ {
+  "chapter": 24,
+  "front": "Rapidly expanding tense scrotum after vasectomy",
+  "back": "Hematoma needing urgent urologic assessment",
+  "domain": "urology",
+  "id": 372
+ },
+ {
+  "chapter": 24,
+  "front": "Antibiotic prophylaxis for routine vasectomy",
+  "back": "Not necessary unless high infection risk",
+  "domain": "urology",
+  "id": 373
+ },
+ {
+  "chapter": 24,
+  "front": "AAP 2012 position on newborn circumcision",
+  "back": "Benefits outweigh risks; not enough to recommend universally",
+  "domain": "urology",
+  "id": 374
+ },
+ {
+  "chapter": 24,
+  "front": "Dorsal hooded foreskin suggests",
+  "back": "Hypospadias; defer circumcision and refer",
+  "domain": "urology",
+  "id": 375
+ },
+ {
+  "chapter": 24,
+  "front": "Sites for dorsal penile nerve block",
+  "back": "10 and 2 o'clock at the base of the penis",
+  "domain": "urology",
+  "id": 376
+ },
+ {
+  "chapter": 24,
+  "front": "Anesthetic to avoid in penile block",
+  "back": "Epinephrine-containing lidocaine",
+  "domain": "urology",
+  "id": 377
+ },
+ {
+  "chapter": 24,
+  "front": "Gomco clamp electrosurgery rule",
+  "back": "Never use electrocautery with a metal clamp",
+  "domain": "urology",
+  "id": 378
+ },
+ {
+  "chapter": 24,
+  "front": "Usual Plastibell separation time",
+  "back": "About 5 to 10 days",
+  "domain": "urology",
+  "id": 379
+ },
+ {
+  "chapter": 24,
+  "front": "Neonatal fever threshold needing urgent evaluation",
+  "back": "38.0 degrees Celsius or higher",
+  "domain": "urology",
+  "id": 380
+ },
+ {
+  "chapter": 25,
+  "front": "French size conversion",
+  "back": "3 Fr equals 1 mm outer diameter",
+  "domain": "urology",
+  "id": 381
+ },
+ {
+  "chapter": 25,
+  "front": "Routine adult catheter size",
+  "back": "14 to 16 Fr",
+  "domain": "urology",
+  "id": 382
+ },
+ {
+  "chapter": 25,
+  "front": "Blood at meatus after pelvic trauma",
+  "back": "No blind catheterization; urology and urethral imaging",
+  "domain": "urology",
+  "id": 383
+ },
+ {
+  "chapter": 25,
+  "front": "When to inflate a male catheter balloon",
+  "back": "After advancing to the bifurcation with urine flow",
+  "domain": "urology",
+  "id": 384
+ },
+ {
+  "chapter": 25,
+  "front": "Catheter for an enlarged prostate",
+  "back": "Coude 16 to 18 Fr, tip directed upward",
+  "domain": "urology",
+  "id": 385
+ },
+ {
+  "chapter": 25,
+  "front": "Iatrogenic injury if foreskin not replaced",
+  "back": "Paraphimosis",
+  "domain": "urology",
+  "id": 386
+ },
+ {
+  "chapter": 25,
+  "front": "Chronic urinary retention definition",
+  "back": "Residual over 300 mL on 2 occasions 6 months apart",
+  "domain": "urology",
+  "id": 387
+ },
+ {
+  "chapter": 25,
+  "front": "Postobstructive diuresis threshold",
+  "back": "Over 200 mL per hour for 2 hours or over 3 L per day",
+  "domain": "urology",
+  "id": 388
+ },
+ {
+  "chapter": 25,
+  "front": "Trial without catheter drug for BPH",
+  "back": "Tamsulosin 0.4 mg daily, trial after about 3 days",
+  "domain": "urology",
+  "id": 389
+ },
+ {
+  "chapter": 25,
+  "front": "Culture when catheter in place over 2 weeks",
+  "back": "Replace catheter and sample the new one",
+  "domain": "urology",
+  "id": 390
+ },
+ {
+  "chapter": 25,
+  "front": "Cloudy urine without symptoms in catheterized patient",
+  "back": "Do not treat",
+  "domain": "urology",
+  "id": 391
+ },
+ {
+  "chapter": 25,
+  "front": "Microscopic hematuria definition",
+  "back": "3 or more red cells per high-power field",
+  "domain": "urology",
+  "id": 392
+ },
+ {
+  "chapter": 25,
+  "front": "Testicular torsion salvage window",
+  "back": "Best within about 6 hours",
+  "domain": "urology",
+  "id": 393
+ },
+ {
+  "chapter": 25,
+  "front": "Priapism time threshold",
+  "back": "Erection longer than 4 hours",
+  "domain": "urology",
+  "id": 394
+ },
+ {
+  "chapter": 25,
+  "front": "Balloon will not deflate after passive drainage",
+  "back": "Cut off the valve; never burst the balloon",
+  "domain": "urology",
+  "id": 395
+ },
+ {
+  "chapter": 26,
+  "front": "Irrigation water temperature for cerumen",
+  "back": "Body temperature, about 37 degrees Celsius",
+  "domain": "head_and_neck",
+  "id": 396
+ },
+ {
+  "chapter": 26,
+  "front": "Contraindications to ear irrigation",
+  "back": "Perforation, tubes, active infection, prior ear surgery",
+  "domain": "head_and_neck",
+  "id": 397
+ },
+ {
+  "chapter": 26,
+  "front": "Preferred wax removal in diabetes",
+  "back": "Manual removal under vision",
+  "domain": "head_and_neck",
+  "id": 398
+ },
+ {
+  "chapter": 26,
+  "front": "Button battery in ear canal",
+  "back": "Emergency removal; no irrigation or drops",
+  "domain": "head_and_neck",
+  "id": 399
+ },
+ {
+  "chapter": 26,
+  "front": "Foreign body never to irrigate besides batteries",
+  "back": "Vegetable matter such as beans or peas",
+  "domain": "head_and_neck",
+  "id": 400
+ },
+ {
+  "chapter": 26,
+  "front": "Live insect in ear with intact drum",
+  "back": "Kill with mineral oil or viscous lidocaine, then remove",
+  "domain": "head_and_neck",
+  "id": 401
+ },
+ {
+  "chapter": 26,
+  "front": "Swollen canal in otitis externa",
+  "back": "Place a wick and apply topical drops",
+  "domain": "head_and_neck",
+  "id": 402
+ },
+ {
+  "chapter": 26,
+  "front": "Drops when the eardrum cannot be seen",
+  "back": "Fluoroquinolone; avoid aminoglycosides",
+  "domain": "head_and_neck",
+  "id": 403
+ },
+ {
+  "chapter": 26,
+  "front": "Essential step after draining auricular hematoma",
+  "back": "Compression bolster for about 5 to 7 days",
+  "domain": "head_and_neck",
+  "id": 404
+ },
+ {
+  "chapter": 26,
+  "front": "Weber in conductive loss",
+  "back": "Lateralizes to the affected ear",
+  "domain": "head_and_neck",
+  "id": 405
+ },
+ {
+  "chapter": 26,
+  "front": "Rinne with bone louder than air",
+  "back": "Conductive loss in that ear",
+  "domain": "head_and_neck",
+  "id": 406
+ },
+ {
+  "chapter": 26,
+  "front": "Sudden sensorineural loss definition",
+  "back": "30 dB or more over 3 consecutive frequencies within 72 hours",
+  "domain": "head_and_neck",
+  "id": 407
+ },
+ {
+  "chapter": 26,
+  "front": "Audiometry deadline for sudden loss",
+  "back": "Within 14 days of onset",
+  "domain": "head_and_neck",
+  "id": 408
+ },
+ {
+  "chapter": 26,
+  "front": "Steroid for sudden loss in adults",
+  "back": "Prednisone 1 mg/kg, maximum 60 mg daily, 10 to 14 days",
+  "domain": "head_and_neck",
+  "id": 409
+ },
+ {
+  "chapter": 26,
+  "front": "Newborn hearing 1-3-6 rule",
+  "back": "Screen by 1, diagnose by 3, intervene by 6 months",
+  "domain": "head_and_neck",
+  "id": 410
+ },
+ {
+  "chapter": 27,
+  "front": "Most common source of anterior epistaxis",
+  "back": "Kiesselbach plexus on the anterior lower septum",
+  "domain": "head_and_neck",
+  "id": 411
+ },
+ {
+  "chapter": 27,
+  "front": "First-aid duration of nasal pressure",
+  "back": "10 to 15 minutes of continuous pressure on the soft nose, leaning forward",
+  "domain": "head_and_neck",
+  "id": 412
+ },
+ {
+  "chapter": 27,
+  "front": "Why cauterize only 1 side of the septum",
+  "back": "Opposing burns can devascularize cartilage and perforate the septum",
+  "domain": "head_and_neck",
+  "id": 413
+ },
+ {
+  "chapter": 27,
+  "front": "Sign that anterior packing has failed",
+  "back": "Continued blood flowing down the posterior pharynx",
+  "domain": "head_and_neck",
+  "id": 414
+ },
+ {
+  "chapter": 27,
+  "front": "Usual duration of an anterior nasal pack",
+  "back": "1 to 3 days",
+  "domain": "head_and_neck",
+  "id": 415
+ },
+ {
+  "chapter": 27,
+  "front": "Two nasal foreign body emergencies",
+  "back": "Button batteries and paired magnets",
+  "domain": "head_and_neck",
+  "id": 416
+ },
+ {
+  "chapter": 27,
+  "front": "Parent's kiss technique",
+  "back": "Caregiver occludes the unaffected nostril and puffs into the child's mouth",
+  "domain": "head_and_neck",
+  "id": 417
+ },
+ {
+  "chapter": 27,
+  "front": "Why a septal hematoma must be drained",
+  "back": "Cartilage necrosis, abscess and saddle nose deformity can follow",
+  "domain": "head_and_neck",
+  "id": 418
+ },
+ {
+  "chapter": 27,
+  "front": "Uvula direction in peritonsillar abscess",
+  "back": "Deviates away from the affected side",
+  "domain": "head_and_neck",
+  "id": 419
+ },
+ {
+  "chapter": 27,
+  "front": "Safe depth for peritonsillar aspiration",
+  "back": "About 1 centimeter, directed straight back, never laterally",
+  "domain": "head_and_neck",
+  "id": 420
+ },
+ {
+  "chapter": 27,
+  "front": "Exception to checking visual acuity first",
+  "back": "Chemical eye injury, where irrigation comes first",
+  "domain": "head_and_neck",
+  "id": 421
+ },
+ {
+  "chapter": 27,
+  "front": "Target pH after ocular chemical irrigation",
+  "back": "7.0 to 7.4, rechecked after 5 to 10 minutes",
+  "domain": "head_and_neck",
+  "id": 422
+ },
+ {
+  "chapter": 27,
+  "front": "Branching fluorescein pattern with terminal bulbs",
+  "back": "Herpes simplex keratitis",
+  "domain": "head_and_neck",
+  "id": 423
+ },
+ {
+  "chapter": 27,
+  "front": "Antibiotic need in contact lens corneal abrasion",
+  "back": "Antipseudomonal cover such as a topical fluoroquinolone, with 24-hour recheck",
+  "domain": "head_and_neck",
+  "id": 424
+ },
+ {
+  "chapter": 27,
+  "front": "Management of suspected open globe",
+  "back": "Rigid shield without pressure, antiemetic, nothing by mouth or drops, urgent transfer",
+  "domain": "head_and_neck",
+  "id": 425
+ },
+ {
+  "chapter": 28,
+  "front": "Landmark separating visceral from somatic anal sensation",
+  "back": "Dentate line",
+  "domain": "gastrointestinal",
+  "id": 426
+ },
+ {
+  "chapter": 28,
+  "front": "Grade III internal hemorrhoid",
+  "back": "Prolapses and requires manual reduction",
+  "domain": "gastrointestinal",
+  "id": 427
+ },
+ {
+  "chapter": 28,
+  "front": "Where to place a hemorrhoid band",
+  "back": "At least 1 to 2 centimeters above the dentate line",
+  "domain": "gastrointestinal",
+  "id": 428
+ },
+ {
+  "chapter": 28,
+  "front": "Triad of pelvic sepsis after banding",
+  "back": "Increasing pain, fever and urinary retention",
+  "domain": "gastrointestinal",
+  "id": 429
+ },
+ {
+  "chapter": 28,
+  "front": "Best window to excise a thrombosed external hemorrhoid",
+  "back": "Within about 72 hours of onset with severe pain",
+  "domain": "gastrointestinal",
+  "id": 430
+ },
+ {
+  "chapter": 28,
+  "front": "Why excise rather than incise a thrombosed hemorrhoid",
+  "back": "Less residual clot and recurrence",
+  "domain": "gastrointestinal",
+  "id": 431
+ },
+ {
+  "chapter": 28,
+  "front": "Typical location of anal fissure",
+  "back": "Posterior midline",
+  "domain": "gastrointestinal",
+  "id": 432
+ },
+ {
+  "chapter": 28,
+  "front": "Meaning of a lateral or painless anal ulcer",
+  "back": "Evaluate for Crohn disease, infection or cancer",
+  "domain": "gastrointestinal",
+  "id": 433
+ },
+ {
+  "chapter": 28,
+  "front": "Topical diltiazem strength for chronic fissure",
+  "back": "2 percent, 2 to 3 times daily for 6 to 8 weeks",
+  "domain": "gastrointestinal",
+  "id": 434
+ },
+ {
+  "chapter": 28,
+  "front": "Contraindication to topical nitroglycerin",
+  "back": "Recent phosphodiesterase type 5 inhibitor use",
+  "domain": "gastrointestinal",
+  "id": 435
+ },
+ {
+  "chapter": 28,
+  "front": "Incision position for perianal abscess",
+  "back": "As close to the anal verge as the cavity allows",
+  "domain": "gastrointestinal",
+  "id": 436
+ },
+ {
+  "chapter": 28,
+  "front": "Where to incise acute pilonidal abscess",
+  "back": "Off the midline",
+  "domain": "gastrointestinal",
+  "id": 437
+ },
+ {
+  "chapter": 28,
+  "front": "Age for colonoscopy evaluation of rectal bleeding",
+  "back": "45 years or older, or younger with alarm features",
+  "domain": "gastrointestinal",
+  "id": 438
+ },
+ {
+  "chapter": 28,
+  "front": "Enema to avoid in older adults or kidney disease",
+  "back": "Sodium phosphate",
+  "domain": "gastrointestinal",
+  "id": 439
+ },
+ {
+  "chapter": 28,
+  "front": "Dislodged gastrostomy with immature tract",
+  "back": "Do not replace blindly; urgent referral to the placing service",
+  "domain": "gastrointestinal",
+  "id": 440
+ },
+ {
+  "chapter": 29,
+  "front": "Time target for ECG in possible acute coronary syndrome",
+  "back": "Within 10 minutes of arrival",
+  "domain": "diagnostics",
+  "id": 441
+ },
+ {
+  "chapter": 29,
+  "front": "Aspirin dose for suspected acute coronary syndrome",
+  "back": "162 to 325 milligrams chewed",
+  "domain": "diagnostics",
+  "id": 442
+ },
+ {
+  "chapter": 29,
+  "front": "Position of lead V1",
+  "back": "Fourth intercostal space, right sternal border",
+  "domain": "diagnostics",
+  "id": 443
+ },
+ {
+  "chapter": 29,
+  "front": "Position of lead V4",
+  "back": "Fifth intercostal space, midclavicular line",
+  "domain": "diagnostics",
+  "id": 444
+ },
+ {
+  "chapter": 29,
+  "front": "ECG sign of arm lead reversal",
+  "back": "Inverted P and QRS in lead I with normal chest lead progression",
+  "domain": "diagnostics",
+  "id": 445
+ },
+ {
+  "chapter": 29,
+  "front": "Normal PR interval",
+  "back": "120 to 200 milliseconds",
+  "domain": "diagnostics",
+  "id": 446
+ },
+ {
+  "chapter": 29,
+  "front": "QRS width indicating bundle branch block",
+  "back": "120 milliseconds or more",
+  "domain": "diagnostics",
+  "id": 447
+ },
+ {
+  "chapter": 29,
+  "front": "QTc level with high torsades risk",
+  "back": "Above 500 milliseconds",
+  "domain": "diagnostics",
+  "id": 448
+ },
+ {
+  "chapter": 29,
+  "front": "Mobitz type II pattern",
+  "back": "Constant PR with sudden nonconducted P waves",
+  "domain": "diagnostics",
+  "id": 449
+ },
+ {
+  "chapter": 29,
+  "front": "Leads for posterior infarction",
+  "back": "V7 to V9",
+  "domain": "diagnostics",
+  "id": 450
+ },
+ {
+  "chapter": 29,
+  "front": "Sokolow-Lyon voltage criterion",
+  "back": "S in V1 plus R in V5 or V6 of 35 millimeters or more",
+  "domain": "diagnostics",
+  "id": 451
+ },
+ {
+  "chapter": 29,
+  "front": "CHA2DS2-VASc anticoagulation threshold",
+  "back": "2 or more in men, 3 or more in women",
+  "domain": "diagnostics",
+  "id": 452
+ },
+ {
+  "chapter": 29,
+  "front": "Monitor for symptoms about every 2 weeks",
+  "back": "External event or mobile telemetry monitor for up to about 30 days",
+  "domain": "diagnostics",
+  "id": 453
+ },
+ {
+  "chapter": 29,
+  "front": "High-risk syncope features",
+  "back": "Exertional or supine, no prodrome, structural disease, abnormal ECG, family sudden death",
+  "domain": "diagnostics",
+  "id": 454
+ },
+ {
+  "chapter": 29,
+  "front": "USPSTF stance on screening ECG in low-risk adults",
+  "back": "Recommends against",
+  "domain": "diagnostics",
+  "id": 455
+ },
+ {
+  "chapter": 30,
+  "front": "Minimum acceptable spirometry maneuvers",
+  "back": "At least 3 acceptable efforts",
+  "domain": "diagnostics",
+  "id": 456
+ },
+ {
+  "chapter": 30,
+  "front": "Repeatability limit for two best FEV1 and FVC",
+  "back": "Within 0.15 liters",
+  "domain": "diagnostics",
+  "id": 457
+ },
+ {
+  "chapter": 30,
+  "front": "Withholding time for short-acting beta agonist before diagnosis",
+  "back": "4 to 6 hours",
+  "domain": "diagnostics",
+  "id": 458
+ },
+ {
+  "chapter": 30,
+  "front": "GOLD ratio confirming COPD",
+  "back": "Post-bronchodilator FEV1/FVC below 0.70",
+  "domain": "diagnostics",
+  "id": 459
+ },
+ {
+  "chapter": 30,
+  "front": "GOLD grade 2 FEV1 range",
+  "back": "50 to 79 percent of predicted",
+  "domain": "diagnostics",
+  "id": 460
+ },
+ {
+  "chapter": 30,
+  "front": "ATS/ERS 2021 positive bronchodilator response",
+  "back": "Change over 10 percent of predicted in FEV1 or FVC",
+  "domain": "diagnostics",
+  "id": 461
+ },
+ {
+  "chapter": 30,
+  "front": "Test needed to confirm restriction",
+  "back": "Total lung capacity",
+  "domain": "diagnostics",
+  "id": 462
+ },
+ {
+  "chapter": 30,
+  "front": "Peak flow red zone",
+  "back": "Below 50 percent of personal best",
+  "domain": "diagnostics",
+  "id": 463
+ },
+ {
+  "chapter": 30,
+  "front": "FeNO level supporting eosinophilic inflammation in adults",
+  "back": "Above 50 parts per billion",
+  "domain": "diagnostics",
+  "id": 464
+ },
+ {
+  "chapter": 30,
+  "front": "Oxygen saturation qualifying for long-term oxygen",
+  "back": "88 percent or below at rest, stable state",
+  "domain": "diagnostics",
+  "id": 465
+ },
+ {
+  "chapter": 30,
+  "front": "High-risk STOP-BANG score",
+  "back": "5 to 8",
+  "domain": "diagnostics",
+  "id": 466
+ },
+ {
+  "chapter": 30,
+  "front": "AHI ranges",
+  "back": "5 to 14 mild, 15 to 29 moderate, 30 or more severe",
+  "domain": "diagnostics",
+  "id": 467
+ },
+ {
+  "chapter": 30,
+  "front": "When home sleep testing is inappropriate",
+  "back": "Significant cardiopulmonary or neuromuscular disease, hypoventilation, opioids, stroke, severe insomnia",
+  "domain": "diagnostics",
+  "id": 468
+ },
+ {
+  "chapter": 30,
+  "front": "Next step after negative home test with strong suspicion",
+  "back": "In-laboratory polysomnography",
+  "domain": "diagnostics",
+  "id": 469
+ },
+ {
+  "chapter": 30,
+  "front": "Testing for every patient with COPD once",
+  "back": "Alpha-1 antitrypsin deficiency",
+  "domain": "diagnostics",
+  "id": 470
+ },
+ {
+  "chapter": 31,
+  "front": "Use-by limit for opened multidose vial",
+  "back": "28 days unless labeled otherwise",
+  "domain": "diagnostics",
+  "id": 471
+ },
+ {
+  "chapter": 31,
+  "front": "Adult deltoid injection angle and usual needle",
+  "back": "90 degrees, 1 inch, 22 to 25 gauge",
+  "domain": "diagnostics",
+  "id": 472
+ },
+ {
+  "chapter": 31,
+  "front": "Preferred infant intramuscular site",
+  "back": "Anterolateral thigh",
+  "domain": "diagnostics",
+  "id": 473
+ },
+ {
+  "chapter": 31,
+  "front": "Cause of shoulder injury related to vaccine administration",
+  "back": "Injecting too high into the bursa region",
+  "domain": "diagnostics",
+  "id": 474
+ },
+ {
+  "chapter": 31,
+  "front": "Tuberculin test dose and reading time",
+  "back": "0.1 milliliter (5 units); read induration at 48 to 72 hours",
+  "domain": "diagnostics",
+  "id": 475
+ },
+ {
+  "chapter": 31,
+  "front": "Tuberculin cutoffs",
+  "back": "5, 10 and 15 millimeters by risk group",
+  "domain": "diagnostics",
+  "id": 476
+ },
+ {
+  "chapter": 31,
+  "front": "Test preferred after BCG vaccination",
+  "back": "Interferon gamma release assay",
+  "domain": "diagnostics",
+  "id": 477
+ },
+ {
+  "chapter": 31,
+  "front": "Order of draw",
+  "back": "Cultures, citrate, serum, heparin, EDTA, gray",
+  "domain": "diagnostics",
+  "id": 478
+ },
+ {
+  "chapter": 31,
+  "front": "Effect of EDTA contamination",
+  "back": "False high potassium and low calcium",
+  "domain": "diagnostics",
+  "id": 479
+ },
+ {
+  "chapter": 31,
+  "front": "Tourniquet time limit",
+  "back": "About 1 minute",
+  "domain": "diagnostics",
+  "id": 480
+ },
+ {
+  "chapter": 31,
+  "front": "Arm to avoid for venipuncture",
+  "back": "Arm with a dialysis fistula or graft",
+  "domain": "diagnostics",
+  "id": 481
+ },
+ {
+  "chapter": 31,
+  "front": "CLIA category for simple office tests",
+  "back": "Waived tests",
+  "domain": "diagnostics",
+  "id": 482
+ },
+ {
+  "chapter": 31,
+  "front": "First capillary blood drop",
+  "back": "Wipe it away",
+  "domain": "diagnostics",
+  "id": 483
+ },
+ {
+  "chapter": 31,
+  "front": "Negative rapid influenza antigen in high-risk patient",
+  "back": "Treat empirically and consider molecular testing",
+  "domain": "diagnostics",
+  "id": 484
+ },
+ {
+  "chapter": 31,
+  "front": "HIV post-exposure prophylaxis latest start",
+  "back": "72 hours, continued for 28 days",
+  "domain": "diagnostics",
+  "id": 485
+ },
+ {
+  "chapter": 32,
+  "front": "Meaning of agonal gasps in an unresponsive person",
+  "back": "Cardiac arrest; start compressions",
+  "domain": "emergencies",
+  "id": 486
+ },
+ {
+  "chapter": 32,
+  "front": "Adult compression rate and depth",
+  "back": "100 to 120 per minute, at least 2 inches and not over 2.4 inches",
+  "domain": "emergencies",
+  "id": 487
+ },
+ {
+  "chapter": 32,
+  "front": "Severe choking in a conscious adult or child",
+  "back": "Alternate 5 back blows and 5 abdominal thrusts",
+  "domain": "emergencies",
+  "id": 488
+ },
+ {
+  "chapter": 32,
+  "front": "Severe choking in an infant",
+  "back": "5 back blows and 5 chest thrusts",
+  "domain": "emergencies",
+  "id": 489
+ },
+ {
+  "chapter": 32,
+  "front": "Epinephrine dose in anaphylaxis",
+  "back": "0.01 milligram per kilogram IM, maximum 0.5 adult and 0.3 child",
+  "domain": "emergencies",
+  "id": 490
+ },
+ {
+  "chapter": 32,
+  "front": "Repeat interval for intramuscular epinephrine",
+  "back": "Every 5 to 15 minutes",
+  "domain": "emergencies",
+  "id": 491
+ },
+ {
+  "chapter": 32,
+  "front": "Duration defining status epilepticus in office",
+  "back": "5 minutes or longer",
+  "domain": "emergencies",
+  "id": 492
+ },
+ {
+  "chapter": 32,
+  "front": "Intramuscular midazolam dose over 40 kilograms",
+  "back": "10 milligrams",
+  "domain": "emergencies",
+  "id": 493
+ },
+ {
+  "chapter": 32,
+  "front": "Glucose for conscious hypoglycemia",
+  "back": "15 to 20 grams, recheck in 15 minutes",
+  "domain": "emergencies",
+  "id": 494
+ },
+ {
+  "chapter": 32,
+  "front": "Glucagon adult doses",
+  "back": "1 milligram IM or 3 milligrams nasally",
+  "domain": "emergencies",
+  "id": 495
+ },
+ {
+  "chapter": 32,
+  "front": "Plain lidocaine maximum",
+  "back": "About 4.5 milligrams per kilogram, up to 300 milligrams",
+  "domain": "emergencies",
+  "id": 496
+ },
+ {
+  "chapter": 32,
+  "front": "Lipid emulsion bolus for local anesthetic toxicity",
+  "back": "20 percent, about 1.5 milliliters per kilogram over 2 to 3 minutes",
+  "domain": "emergencies",
+  "id": 497
+ },
+ {
+  "chapter": 32,
+  "front": "Early symptoms of local anesthetic toxicity",
+  "back": "Circumoral numbness, metallic taste, tinnitus, agitation",
+  "domain": "emergencies",
+  "id": 498
+ },
+ {
+  "chapter": 32,
+  "front": "Sign of compartment syndrome",
+  "back": "Pain on passive stretch, often out of proportion",
+  "domain": "emergencies",
+  "id": 499
+ },
+ {
+  "chapter": 32,
+  "front": "Stress dose for adrenal crisis",
+  "back": "Hydrocortisone 100 milligrams IM or IV",
+  "domain": "emergencies",
+  "id": 500
+ }
+]
